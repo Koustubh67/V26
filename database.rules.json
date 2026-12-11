@@ -1,0 +1,106 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['displayName', 'avatarId', 'stats'])",
+        "displayName": { ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 16" },
+        "avatarId": { ".validate": "newData.isNumber()" }
+      }
+    },
+
+    "status": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+
+    "matchmaking_queue": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      "$uid": {
+        ".validate": "newData.hasChildren(['status', 'ts'])",
+        "status": { ".validate": "newData.val() === 'waiting' || newData.val() === 'matched'" },
+        "ts": { ".validate": "newData.isNumber()" }
+      }
+    },
+
+    "rooms": {
+      "$roomId": {
+        ".write": "auth != null && ((!data.exists() && newData.child('meta/hostUid').val() === auth.uid) || (data.exists() && !newData.exists() && (data.child('meta/hostUid').val() === auth.uid || data.child('meta/guestUid').val() === auth.uid)) || (data.exists() && newData.child('meta/hostUid').val() === auth.uid && data.child('meta/createdAt').val() < now - 7200000))",
+
+        "meta": {
+          ".read": "auth != null",
+          ".write": "auth != null && data.exists() && (data.child('hostUid').val() === auth.uid || data.child('guestUid').val() === auth.uid || (!data.child('guestUid').exists() && newData.child('guestUid').val() === auth.uid))",
+          ".validate": "newData.hasChildren(['hostUid', 'overs', 'wickets', 'status']) && (!data.exists() || data.child('createdAt').val() < now - 7200000 || (newData.child('hostUid').val() === data.child('hostUid').val() && (!data.child('guestUid').exists() || newData.child('guestUid').val() === data.child('guestUid').val())))"
+        },
+
+        "presence": {
+          ".read": "auth != null",
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)"
+          }
+        },
+
+        "score": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid"
+        },
+
+        "toss": {
+          "locked": {
+            ".read": "auth != null && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+            "$uid": {
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+              ".validate": "newData.val() === true"
+            }
+          },
+          "moves": {
+            "$uid": {
+              ".read": "auth != null && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid) && (auth.uid === $uid || data.parent().child(auth.uid).exists())",
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+              ".validate": "newData.child('n').isNumber() && newData.child('n').val() >= 0 && newData.child('n').val() <= 6"
+            }
+          },
+          "decision": {
+            ".read": "auth != null && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+            ".write": "auth != null && !data.exists() && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+            ".validate": "newData.child('by').val() === auth.uid && (newData.child('choice').val() === 'bat' || newData.child('choice').val() === 'bowl')"
+          }
+        },
+
+        "reactions": {
+          ".read": "auth != null && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid) && (!data.exists() || now - data.child('t').val() >= 800)",
+            ".validate": "newData.hasChildren(['e', 't']) && newData.child('e').isNumber() && newData.child('e').val() >= 0 && newData.child('e').val() <= 7 && newData.child('t').val() === now"
+          }
+        },
+
+        "balls": {
+          "$delivery": {
+            "locked": {
+              ".read": "auth != null && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+              "$uid": {
+                ".write": "auth != null && auth.uid === $uid && !data.exists() && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+                ".validate": "newData.val() === true"
+              }
+            },
+            "moves": {
+              "$uid": {
+                ".read": "auth != null && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid) && (auth.uid === $uid || data.parent().child(auth.uid).exists())",
+                ".write": "auth != null && auth.uid === $uid && !data.exists() && (root.child('rooms/' + $roomId + '/meta/hostUid').val() === auth.uid || root.child('rooms/' + $roomId + '/meta/guestUid').val() === auth.uid)",
+                ".validate": "newData.child('n').isNumber() && newData.child('n').val() >= 0 && newData.child('n').val() <= 6 && (!newData.child('p').exists() || newData.child('p').isBoolean())"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

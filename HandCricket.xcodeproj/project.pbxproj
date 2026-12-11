@@ -1,0 +1,833 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02AB93F2F1F4AF5BB9A7E734 /* OnlineFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D86847592AB3F3BB05B39A2 /* OnlineFlowView.swift */; };
+		0911B089E2A1F7EEDE4BC7EE /* SetupSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD84425E3E90AB0E6D73239 /* SetupSheets.swift */; };
+		0973C1791961CAD538AEDC14 /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD9F13520CFB300F33937C4 /* PlayView.swift */; };
+		0B5ACC9BD41C5F2730A3970C /* MatchSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A9A9076B82BF2BEC1C2AFB /* MatchSetup.swift */; };
+		0D4CC095487E8130E5AFE835 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF1033C7DF845A5BCBC2B1A /* AppSettings.swift */; };
+		1105AB0B7D8F0444F3CCC14D /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE7726A727CDE6B492BA4312 /* SplashView.swift */; };
+		1355737679B1957DDD6DE541 /* MatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55AAEE22BE902A86DE90D680 /* MatchViewModel.swift */; };
+		165A9F02283DB99B23902034 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045ECF2E314BE9EF6A10CEAE /* Haptics.swift */; };
+		2068CE0C821CFAA429111390 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6F7A74172B229A1C31AF4AE7 /* Assets.xcassets */; };
+		26935552FF644A1CF7C40C3E /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908BAD6279B612FF32E1EB3A /* ProfileStore.swift */; };
+		269383B0804EAEE5D6A6DCAD /* MatchRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F81860280D77632FC878A274 /* MatchRow.swift */; };
+		2B737C8719D7F3DD070A4149 /* PortalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776CD82490510C432AF7671E /* PortalViewModel.swift */; };
+		2C0B1E2F5BF9023BF4596EF6 /* LiveServerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF9A007A128040B0906049B3 /* LiveServerUITests.swift */; };
+		315AA890D4058CC302891D90 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = 15FDDEC407526E9B9476FB6F /* FirebaseRemoteConfig */; };
+		321167DAD0ACB9BCE62ECB24 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 1365A9E472316A6B2D9E0426 /* FirebaseAuth */; };
+		32C058CA86F905F50CD54F8D /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B43E0DCF8BD2309C7F04A2C1 /* ProfileView.swift */; };
+		3430C71DF36E54BCF3FBD67E /* OnlineLobbyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4B1E6B0F2177A17A49B7301 /* OnlineLobbyViewModel.swift */; };
+		3582C3D6958222CEC3AFD877 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D487A6EA8B7782BBF5166643 /* ProfileViewModel.swift */; };
+		3A34A8648416FE12C9452A24 /* RemoteConfigService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E9FE07056AE4602239EED34 /* RemoteConfigService.swift */; };
+		3ABDD70C8CC86817C4BCB3EA /* AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C69796A3C481CB3B0EC8DCE9 /* AvatarView.swift */; };
+		3DFD9A7346F03B6F89F4EEF8 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = B3855C4C4419E73999D42521 /* FirebaseDatabase */; };
+		4E0F2DFE8E4E82797D56871E /* PortalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */; };
+		508FEA09928AA491180B2102 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09CB8505BC682631DC671552 /* Theme.swift */; };
+		5DC87C846C6313634124D904 /* BallChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2B7A3930E08F64DA43A3028 /* BallChip.swift */; };
+		5FF5A4AAC398346650044C47 /* MatchmakingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0ABCD6E47126B6FD4048EA6 /* MatchmakingService.swift */; };
+		6EEA49F58AE1E692DAB5447A /* OnlineRoom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08898CBA67DA86FED5C2AA22 /* OnlineRoom.swift */; };
+		704BA5F8B3BBDA260D7AC4E6 /* Confetti.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95581CB27A30AACD22C79761 /* Confetti.swift */; };
+		71401878E91104FFB0E35CAD /* MatchesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E43A6576575622D70F2EE296 /* MatchesViewModel.swift */; };
+		75939FB3D3FBC8B915BF9771 /* GameRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B85588A7D1FB27DB8B40EF /* GameRules.swift */; };
+		7F42BFB35342D01EC5AC31D1 /* ScorecardSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1088CAB0BEB3521CC93D8EE5 /* ScorecardSheet.swift */; };
+		83F0C27E1955948762F9C2DB /* GameRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17819461296A3EB0A8DE7310 /* GameRulesTests.swift */; };
+		86EC369CB18DEB7EDAE0584F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E3B6DBFCBBE2B0B15ADEDACD /* GoogleService-Info.plist */; };
+		8AC4C58051B492B52BACB78E /* PortalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F23EC2CFDACE92FDB43C38 /* PortalView.swift */; };
+		8F5771CC94DD7418E0E469A4 /* TacticalAI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9294E414A0EB79849DF0A5EC /* TacticalAI.swift */; };
+		9A4091AEC4C82CABF91EB003 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 112FD327A5E973A80D47F932 /* AppState.swift */; };
+		9E97102CF7075EF4CF505E9A /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD727A45EF28A759EF5357F /* MatchView.swift */; };
+		9EA5BDEBE985ED6D1514208B /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35C52D3CB6655D6B9CD9600 /* HomeViewModel.swift */; };
+		A2094970DF47E4F3158AD53A /* TossView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B8711B016F8BB245BDE5BA5 /* TossView.swift */; };
+		A3F25BBC54FBB05D76165FBA /* HowToPlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B5FD4827BBD037501F89AD /* HowToPlayView.swift */; };
+		ACFC0A2327B33672B6EAB63A /* MatchesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E64C07B1DEAD9723FC37BB /* MatchesView.swift */; };
+		B01940A37C6870F0F0FDEDEA /* OnlineFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB285506260516623D8181DE /* OnlineFlowUITests.swift */; };
+		BECD43C9D42454ABC969A8CC /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03C36AD3A5ADF60FF7005F33 /* FirebaseService.swift */; };
+		CA48F19B070D26D2F52E58B5 /* Reaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A5ABC6D87734549D07A809 /* Reaction.swift */; };
+		D08887992CF7FED36E01D394 /* ResultOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */; };
+		D151BAE02B16CDCFD7FA9297 /* HandGlyph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6740D878FF9143E7A0713C /* HandGlyph.swift */; };
+		DADE06E1248CE6E16E71EF4B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F81D750D06DF50F3D9367E89 /* OnboardingView.swift */; };
+		E09789CF102FC81A1CC267D1 /* HandCricketApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1691572138041B9EF4C962C0 /* HandCricketApp.swift */; };
+		E5126F15A9043E3B563F8065 /* OnlineModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3EF0458EF0045A1DCCB8319 /* OnlineModels.swift */; };
+		E603364D39ADF3F633661C81 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */; };
+		EB96BDB70C46589C7264FBB2 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D39570304C68C5749454DD /* SoundEngine.swift */; };
+		F35CAACB356F594BF4DAE4C9 /* ModeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD640B7194A929E9C3C74AE1 /* ModeStyle.swift */; };
+		FF946962323C98DC2E189237 /* GameFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77CB4F561FAF6D2D7D53AD40 /* GameFlowUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF59F6F7BBB1059E9E70128A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0167B172DEF7A17C1C0ADB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 21A5518CEA9ED6450208A9E3;
+			remoteInfo = HandCricket;
+		};
+		F2D3A4A589ECBF8F9C06EFEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0167B172DEF7A17C1C0ADB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 21A5518CEA9ED6450208A9E3;
+			remoteInfo = HandCricket;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03C36AD3A5ADF60FF7005F33 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		045ECF2E314BE9EF6A10CEAE /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		08898CBA67DA86FED5C2AA22 /* OnlineRoom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineRoom.swift; sourceTree = "<group>"; };
+		09CB8505BC682631DC671552 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		0BF1033C7DF845A5BCBC2B1A /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalUITests.swift; sourceTree = "<group>"; };
+		1088CAB0BEB3521CC93D8EE5 /* ScorecardSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScorecardSheet.swift; sourceTree = "<group>"; };
+		112FD327A5E973A80D47F932 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		1691572138041B9EF4C962C0 /* HandCricketApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandCricketApp.swift; sourceTree = "<group>"; };
+		17819461296A3EB0A8DE7310 /* GameRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRulesTests.swift; sourceTree = "<group>"; };
+		2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		23E64C07B1DEAD9723FC37BB /* MatchesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesView.swift; sourceTree = "<group>"; };
+		27B5FD4827BBD037501F89AD /* HowToPlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToPlayView.swift; sourceTree = "<group>"; };
+		2A6740D878FF9143E7A0713C /* HandGlyph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGlyph.swift; sourceTree = "<group>"; };
+		2DD727A45EF28A759EF5357F /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
+		3A05597821D9FA6D7BDB82A2 /* HandCricketTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HandCricketTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D86847592AB3F3BB05B39A2 /* OnlineFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFlowView.swift; sourceTree = "<group>"; };
+		428B1E486D515C6C1D59BD5D /* HandCricket.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HandCricket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		459BD9CF5C86B40F56A64428 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultOverlay.swift; sourceTree = "<group>"; };
+		4B8711B016F8BB245BDE5BA5 /* TossView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TossView.swift; sourceTree = "<group>"; };
+		55AAEE22BE902A86DE90D680 /* MatchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchViewModel.swift; sourceTree = "<group>"; };
+		67D39570304C68C5749454DD /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
+		6F7A74172B229A1C31AF4AE7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		776CD82490510C432AF7671E /* PortalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalViewModel.swift; sourceTree = "<group>"; };
+		77CB4F561FAF6D2D7D53AD40 /* GameFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameFlowUITests.swift; sourceTree = "<group>"; };
+		7DD9F13520CFB300F33937C4 /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
+		7E9FE07056AE4602239EED34 /* RemoteConfigService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteConfigService.swift; sourceTree = "<group>"; };
+		85A5ABC6D87734549D07A809 /* Reaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reaction.swift; sourceTree = "<group>"; };
+		908BAD6279B612FF32E1EB3A /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		90A9A9076B82BF2BEC1C2AFB /* MatchSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchSetup.swift; sourceTree = "<group>"; };
+		9294E414A0EB79849DF0A5EC /* TacticalAI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TacticalAI.swift; sourceTree = "<group>"; };
+		93F23EC2CFDACE92FDB43C38 /* PortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalView.swift; sourceTree = "<group>"; };
+		95581CB27A30AACD22C79761 /* Confetti.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Confetti.swift; sourceTree = "<group>"; };
+		A0ABCD6E47126B6FD4048EA6 /* MatchmakingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchmakingService.swift; sourceTree = "<group>"; };
+		A35C52D3CB6655D6B9CD9600 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		A4B1E6B0F2177A17A49B7301 /* OnlineLobbyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineLobbyViewModel.swift; sourceTree = "<group>"; };
+		AD640B7194A929E9C3C74AE1 /* ModeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeStyle.swift; sourceTree = "<group>"; };
+		AE7726A727CDE6B492BA4312 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		AF9A007A128040B0906049B3 /* LiveServerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveServerUITests.swift; sourceTree = "<group>"; };
+		AFD84425E3E90AB0E6D73239 /* SetupSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupSheets.swift; sourceTree = "<group>"; };
+		B43E0DCF8BD2309C7F04A2C1 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		C69796A3C481CB3B0EC8DCE9 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarView.swift; sourceTree = "<group>"; };
+		CB285506260516623D8181DE /* OnlineFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFlowUITests.swift; sourceTree = "<group>"; };
+		D3EF0458EF0045A1DCCB8319 /* OnlineModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineModels.swift; sourceTree = "<group>"; };
+		D487A6EA8B7782BBF5166643 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		E2B7A3930E08F64DA43A3028 /* BallChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallChip.swift; sourceTree = "<group>"; };
+		E3B6DBFCBBE2B0B15ADEDACD /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		E43A6576575622D70F2EE296 /* MatchesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesViewModel.swift; sourceTree = "<group>"; };
+		F19C3047B869868A33686A81 /* HandCricketUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HandCricketUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7B85588A7D1FB27DB8B40EF /* GameRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRules.swift; sourceTree = "<group>"; };
+		F81860280D77632FC878A274 /* MatchRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRow.swift; sourceTree = "<group>"; };
+		F81D750D06DF50F3D9367E89 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5DD15DC4B5637E53BA7E1CF5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				321167DAD0ACB9BCE62ECB24 /* FirebaseAuth in Frameworks */,
+				3DFD9A7346F03B6F89F4EEF8 /* FirebaseDatabase in Frameworks */,
+				315AA890D4058CC302891D90 /* FirebaseRemoteConfig in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DBBE3E396D6C06AFB0B5860 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C69796A3C481CB3B0EC8DCE9 /* AvatarView.swift */,
+				E2B7A3930E08F64DA43A3028 /* BallChip.swift */,
+				95581CB27A30AACD22C79761 /* Confetti.swift */,
+				2A6740D878FF9143E7A0713C /* HandGlyph.swift */,
+				F81860280D77632FC878A274 /* MatchRow.swift */,
+				AD640B7194A929E9C3C74AE1 /* ModeStyle.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		1366EFF953EA24FCC71A8AC5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				428B1E486D515C6C1D59BD5D /* HandCricket.app */,
+				3A05597821D9FA6D7BDB82A2 /* HandCricketTests.xctest */,
+				F19C3047B869868A33686A81 /* HandCricketUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		25128DE82F4B34DC0223E249 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				F7B85588A7D1FB27DB8B40EF /* GameRules.swift */,
+				90A9A9076B82BF2BEC1C2AFB /* MatchSetup.swift */,
+				85A5ABC6D87734549D07A809 /* Reaction.swift */,
+				9294E414A0EB79849DF0A5EC /* TacticalAI.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		67321983D702FCD85CACBD78 /* Match */ = {
+			isa = PBXGroup;
+			children = (
+				2DD727A45EF28A759EF5357F /* MatchView.swift */,
+				489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */,
+				4B8711B016F8BB245BDE5BA5 /* TossView.swift */,
+			);
+			path = Match;
+			sourceTree = "<group>";
+		};
+		693549E240421AACBA516E73 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0DBBE3E396D6C06AFB0B5860 /* Components */,
+				67321983D702FCD85CACBD78 /* Match */,
+				DFC86730D916881F8752B506 /* Screens */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		76920B4C0B42CBE1CED0C38B /* HandCricket */ = {
+			isa = PBXGroup;
+			children = (
+				459BD9CF5C86B40F56A64428 /* Info.plist */,
+				896186D80C3126671901EE2B /* App */,
+				D4D5C6B1F2CE6A5D8C968ED8 /* Core */,
+				25128DE82F4B34DC0223E249 /* Game */,
+				7ABAB8DE22EC25073FCBFEC9 /* Online */,
+				A8A5B6E93341BDFB09CBEA39 /* Resources */,
+				E6E99D9484275BC8E82140E5 /* ViewModels */,
+				693549E240421AACBA516E73 /* Views */,
+			);
+			path = HandCricket;
+			sourceTree = "<group>";
+		};
+		7ABAB8DE22EC25073FCBFEC9 /* Online */ = {
+			isa = PBXGroup;
+			children = (
+				03C36AD3A5ADF60FF7005F33 /* FirebaseService.swift */,
+				A0ABCD6E47126B6FD4048EA6 /* MatchmakingService.swift */,
+				D3EF0458EF0045A1DCCB8319 /* OnlineModels.swift */,
+				08898CBA67DA86FED5C2AA22 /* OnlineRoom.swift */,
+				7E9FE07056AE4602239EED34 /* RemoteConfigService.swift */,
+			);
+			path = Online;
+			sourceTree = "<group>";
+		};
+		896186D80C3126671901EE2B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				112FD327A5E973A80D47F932 /* AppState.swift */,
+				1691572138041B9EF4C962C0 /* HandCricketApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A8A5B6E93341BDFB09CBEA39 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6F7A74172B229A1C31AF4AE7 /* Assets.xcassets */,
+				E3B6DBFCBBE2B0B15ADEDACD /* GoogleService-Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C72FCBAD6AC75D319E219F4E /* HandCricketTests */ = {
+			isa = PBXGroup;
+			children = (
+				17819461296A3EB0A8DE7310 /* GameRulesTests.swift */,
+			);
+			path = HandCricketTests;
+			sourceTree = "<group>";
+		};
+		C8A54586D416DDF0DBF26094 = {
+			isa = PBXGroup;
+			children = (
+				76920B4C0B42CBE1CED0C38B /* HandCricket */,
+				C72FCBAD6AC75D319E219F4E /* HandCricketTests */,
+				C8B9BE1DEA0A039760A1FDCB /* HandCricketUITests */,
+				1366EFF953EA24FCC71A8AC5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C8B9BE1DEA0A039760A1FDCB /* HandCricketUITests */ = {
+			isa = PBXGroup;
+			children = (
+				77CB4F561FAF6D2D7D53AD40 /* GameFlowUITests.swift */,
+				AF9A007A128040B0906049B3 /* LiveServerUITests.swift */,
+				CB285506260516623D8181DE /* OnlineFlowUITests.swift */,
+				0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */,
+			);
+			path = HandCricketUITests;
+			sourceTree = "<group>";
+		};
+		D4D5C6B1F2CE6A5D8C968ED8 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				0BF1033C7DF845A5BCBC2B1A /* AppSettings.swift */,
+				045ECF2E314BE9EF6A10CEAE /* Haptics.swift */,
+				908BAD6279B612FF32E1EB3A /* ProfileStore.swift */,
+				67D39570304C68C5749454DD /* SoundEngine.swift */,
+				09CB8505BC682631DC671552 /* Theme.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		DFC86730D916881F8752B506 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				27B5FD4827BBD037501F89AD /* HowToPlayView.swift */,
+				2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */,
+				23E64C07B1DEAD9723FC37BB /* MatchesView.swift */,
+				F81D750D06DF50F3D9367E89 /* OnboardingView.swift */,
+				3D86847592AB3F3BB05B39A2 /* OnlineFlowView.swift */,
+				7DD9F13520CFB300F33937C4 /* PlayView.swift */,
+				93F23EC2CFDACE92FDB43C38 /* PortalView.swift */,
+				B43E0DCF8BD2309C7F04A2C1 /* ProfileView.swift */,
+				1088CAB0BEB3521CC93D8EE5 /* ScorecardSheet.swift */,
+				AFD84425E3E90AB0E6D73239 /* SetupSheets.swift */,
+				AE7726A727CDE6B492BA4312 /* SplashView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		E6E99D9484275BC8E82140E5 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A35C52D3CB6655D6B9CD9600 /* HomeViewModel.swift */,
+				E43A6576575622D70F2EE296 /* MatchesViewModel.swift */,
+				55AAEE22BE902A86DE90D680 /* MatchViewModel.swift */,
+				A4B1E6B0F2177A17A49B7301 /* OnlineLobbyViewModel.swift */,
+				776CD82490510C432AF7671E /* PortalViewModel.swift */,
+				D487A6EA8B7782BBF5166643 /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		025CE1E400EF2BE6CFBB147E /* HandCricketTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "HandCricketTests" */;
+			buildPhases = (
+				80316C86BCB409A940A41F94 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				52B4D5E1B6FE453C3C006419 /* PBXTargetDependency */,
+			);
+			name = HandCricketTests;
+			packageProductDependencies = (
+			);
+			productName = HandCricketTests;
+			productReference = 3A05597821D9FA6D7BDB82A2 /* HandCricketTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		21A5518CEA9ED6450208A9E3 /* HandCricket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "HandCricket" */;
+			buildPhases = (
+				596D44B51A57E2795B94451E /* Sources */,
+				C2090ECCDEF22735F3AA5972 /* Resources */,
+				5DD15DC4B5637E53BA7E1CF5 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HandCricket;
+			packageProductDependencies = (
+				1365A9E472316A6B2D9E0426 /* FirebaseAuth */,
+				B3855C4C4419E73999D42521 /* FirebaseDatabase */,
+				15FDDEC407526E9B9476FB6F /* FirebaseRemoteConfig */,
+			);
+			productName = HandCricket;
+			productReference = 428B1E486D515C6C1D59BD5D /* HandCricket.app */;
+			productType = "com.apple.product-type.application";
+		};
+		337D005BD300A948AF54A0C7 /* HandCricketUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "HandCricketUITests" */;
+			buildPhases = (
+				B06B0E3FF5B0E1318A7E7A5B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6A2D0CE6B2280C57CBC3F86 /* PBXTargetDependency */,
+			);
+			name = HandCricketUITests;
+			packageProductDependencies = (
+			);
+			productName = HandCricketUITests;
+			productReference = F19C3047B869868A33686A81 /* HandCricketUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0167B172DEF7A17C1C0ADB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					21A5518CEA9ED6450208A9E3 = {
+						ProvisioningStyle = Automatic;
+					};
+					337D005BD300A948AF54A0C7 = {
+						TestTargetID = 21A5518CEA9ED6450208A9E3;
+					};
+				};
+			};
+			buildConfigurationList = 203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "HandCricket" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C8A54586D416DDF0DBF26094;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1366EFF953EA24FCC71A8AC5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				21A5518CEA9ED6450208A9E3 /* HandCricket */,
+				025CE1E400EF2BE6CFBB147E /* HandCricketTests */,
+				337D005BD300A948AF54A0C7 /* HandCricketUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C2090ECCDEF22735F3AA5972 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2068CE0C821CFAA429111390 /* Assets.xcassets in Resources */,
+				86EC369CB18DEB7EDAE0584F /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		596D44B51A57E2795B94451E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D4CC095487E8130E5AFE835 /* AppSettings.swift in Sources */,
+				9A4091AEC4C82CABF91EB003 /* AppState.swift in Sources */,
+				3ABDD70C8CC86817C4BCB3EA /* AvatarView.swift in Sources */,
+				5DC87C846C6313634124D904 /* BallChip.swift in Sources */,
+				704BA5F8B3BBDA260D7AC4E6 /* Confetti.swift in Sources */,
+				BECD43C9D42454ABC969A8CC /* FirebaseService.swift in Sources */,
+				75939FB3D3FBC8B915BF9771 /* GameRules.swift in Sources */,
+				E09789CF102FC81A1CC267D1 /* HandCricketApp.swift in Sources */,
+				D151BAE02B16CDCFD7FA9297 /* HandGlyph.swift in Sources */,
+				165A9F02283DB99B23902034 /* Haptics.swift in Sources */,
+				9EA5BDEBE985ED6D1514208B /* HomeViewModel.swift in Sources */,
+				A3F25BBC54FBB05D76165FBA /* HowToPlayView.swift in Sources */,
+				E603364D39ADF3F633661C81 /* MainTabView.swift in Sources */,
+				269383B0804EAEE5D6A6DCAD /* MatchRow.swift in Sources */,
+				0B5ACC9BD41C5F2730A3970C /* MatchSetup.swift in Sources */,
+				9E97102CF7075EF4CF505E9A /* MatchView.swift in Sources */,
+				1355737679B1957DDD6DE541 /* MatchViewModel.swift in Sources */,
+				ACFC0A2327B33672B6EAB63A /* MatchesView.swift in Sources */,
+				71401878E91104FFB0E35CAD /* MatchesViewModel.swift in Sources */,
+				5FF5A4AAC398346650044C47 /* MatchmakingService.swift in Sources */,
+				F35CAACB356F594BF4DAE4C9 /* ModeStyle.swift in Sources */,
+				DADE06E1248CE6E16E71EF4B /* OnboardingView.swift in Sources */,
+				02AB93F2F1F4AF5BB9A7E734 /* OnlineFlowView.swift in Sources */,
+				3430C71DF36E54BCF3FBD67E /* OnlineLobbyViewModel.swift in Sources */,
+				E5126F15A9043E3B563F8065 /* OnlineModels.swift in Sources */,
+				6EEA49F58AE1E692DAB5447A /* OnlineRoom.swift in Sources */,
+				0973C1791961CAD538AEDC14 /* PlayView.swift in Sources */,
+				8AC4C58051B492B52BACB78E /* PortalView.swift in Sources */,
+				2B737C8719D7F3DD070A4149 /* PortalViewModel.swift in Sources */,
+				26935552FF644A1CF7C40C3E /* ProfileStore.swift in Sources */,
+				32C058CA86F905F50CD54F8D /* ProfileView.swift in Sources */,
+				3582C3D6958222CEC3AFD877 /* ProfileViewModel.swift in Sources */,
+				CA48F19B070D26D2F52E58B5 /* Reaction.swift in Sources */,
+				3A34A8648416FE12C9452A24 /* RemoteConfigService.swift in Sources */,
+				D08887992CF7FED36E01D394 /* ResultOverlay.swift in Sources */,
+				7F42BFB35342D01EC5AC31D1 /* ScorecardSheet.swift in Sources */,
+				0911B089E2A1F7EEDE4BC7EE /* SetupSheets.swift in Sources */,
+				EB96BDB70C46589C7264FBB2 /* SoundEngine.swift in Sources */,
+				1105AB0B7D8F0444F3CCC14D /* SplashView.swift in Sources */,
+				8F5771CC94DD7418E0E469A4 /* TacticalAI.swift in Sources */,
+				508FEA09928AA491180B2102 /* Theme.swift in Sources */,
+				A2094970DF47E4F3158AD53A /* TossView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80316C86BCB409A940A41F94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83F0C27E1955948762F9C2DB /* GameRulesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B06B0E3FF5B0E1318A7E7A5B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF946962323C98DC2E189237 /* GameFlowUITests.swift in Sources */,
+				2C0B1E2F5BF9023BF4596EF6 /* LiveServerUITests.swift in Sources */,
+				B01940A37C6870F0F0FDEDEA /* OnlineFlowUITests.swift in Sources */,
+				4E0F2DFE8E4E82797D56871E /* PortalUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		52B4D5E1B6FE453C3C006419 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 21A5518CEA9ED6450208A9E3 /* HandCricket */;
+			targetProxy = F2D3A4A589ECBF8F9C06EFEE /* PBXContainerItemProxy */;
+		};
+		A6A2D0CE6B2280C57CBC3F86 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 21A5518CEA9ED6450208A9E3 /* HandCricket */;
+			targetProxy = EF59F6F7BBB1059E9E70128A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		196E9F920C9F95983EDEED71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandCricket.app/HandCricket";
+			};
+			name = Release;
+		};
+		1A12A5111DB7F2A9264FD889 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = HandCricket/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild;
+				PRODUCT_NAME = HandCricket;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3796A625BF8B1C9F48D3D6EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		785260A97AEB1D225C4D2080 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandCricket.app/HandCricket";
+			};
+			name = Debug;
+		};
+		AA44D68CD153ACFEF660E837 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E51D65C0BCFC746A5449034A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = HandCricket/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild;
+				PRODUCT_NAME = HandCricket;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F15DF65876CF5ED9680CDFC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HandCricket;
+			};
+			name = Debug;
+		};
+		FA05EDDF6FC0FD07BA5D5E7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HandCricket;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "HandCricketTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				785260A97AEB1D225C4D2080 /* Debug */,
+				196E9F920C9F95983EDEED71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "HandCricket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3796A625BF8B1C9F48D3D6EA /* Debug */,
+				AA44D68CD153ACFEF660E837 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "HandCricket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A12A5111DB7F2A9264FD889 /* Debug */,
+				E51D65C0BCFC746A5449034A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "HandCricketUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F15DF65876CF5ED9680CDFC9 /* Debug */,
+				FA05EDDF6FC0FD07BA5D5E7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1365A9E472316A6B2D9E0426 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		15FDDEC407526E9B9476FB6F /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		B3855C4C4419E73999D42521 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AA0167B172DEF7A17C1C0ADB /* Project object */;
+}
