@@ -2,7 +2,9 @@ import SwiftUI
 
 /// 1.5–2s splash while Firebase signs in anonymously and Remote Config loads in the background
 /// (PRD §3.1). If the config is slower than the animation, a small spinner shows until it arrives
-/// (at most a few seconds; see `AppState.launchConfigTimeout`).
+/// (at most a few seconds; see `AppState.launchConfigTimeout`). When the company page is switched
+/// on, it loads behind the splash, which stays up until the page is ready (at most
+/// `AppState.portalLoadTimeout`).
 struct SplashView: View {
     @EnvironmentObject private var appState: AppState
     @State private var clashed = false
@@ -34,10 +36,10 @@ struct SplashView: View {
                 .frame(height: 124)
 
                 VStack(spacing: 10) {
-                    Text("Hand Cricket")
+                    Text("Roovix")
                         .font(.display(40, .black))
                         .foregroundColor(Theme.textPrimary)
-                    Text("PRO")
+                    Text("HAND CRICKET")
                         .font(.display(15, .black))
                         .tracking(4)
                         .foregroundColor(Theme.ink)

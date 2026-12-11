@@ -15,7 +15,7 @@ struct ProfileView: View {
                 careerSection.appear(1)
                 settingsSection.appear(2)
                 dataSection.appear(3)
-                Text("Hand Cricket Pro · v\(vm.appVersion)")
+                Text("Roovix · v\(vm.appVersion)")
                     .font(.ui(12, .semibold))
                     .foregroundColor(Theme.textTertiary)
                     .frame(maxWidth: .infinity)

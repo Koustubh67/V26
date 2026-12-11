@@ -17,9 +17,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
-               BuildableName = "HandCricket.app"
-               BlueprintName = "HandCricket"
-               ReferencedContainer = "container:HandCricket.xcodeproj">
+               BuildableName = "Roovix.app"
+               BlueprintName = "Roovix"
+               ReferencedContainer = "container:Roovix.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -31,9 +31,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "025CE1E400EF2BE6CFBB147E"
-               BuildableName = "HandCricketTests.xctest"
-               BlueprintName = "HandCricketTests"
-               ReferencedContainer = "container:HandCricket.xcodeproj">
+               BuildableName = "RoovixTests.xctest"
+               BlueprintName = "RoovixTests"
+               ReferencedContainer = "container:Roovix.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -45,9 +45,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "337D005BD300A948AF54A0C7"
-               BuildableName = "HandCricketUITests.xctest"
-               BlueprintName = "HandCricketUITests"
-               ReferencedContainer = "container:HandCricket.xcodeproj">
+               BuildableName = "RoovixUITests.xctest"
+               BlueprintName = "RoovixUITests"
+               ReferencedContainer = "container:Roovix.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -62,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
-            BuildableName = "HandCricket.app"
-            BlueprintName = "HandCricket"
-            ReferencedContainer = "container:HandCricket.xcodeproj">
+            BuildableName = "Roovix.app"
+            BlueprintName = "Roovix"
+            ReferencedContainer = "container:Roovix.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -74,9 +74,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "025CE1E400EF2BE6CFBB147E"
-               BuildableName = "HandCricketTests.xctest"
-               BlueprintName = "HandCricketTests"
-               ReferencedContainer = "container:HandCricket.xcodeproj">
+               BuildableName = "RoovixTests.xctest"
+               BlueprintName = "RoovixTests"
+               ReferencedContainer = "container:Roovix.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
@@ -85,9 +85,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "337D005BD300A948AF54A0C7"
-               BuildableName = "HandCricketUITests.xctest"
-               BlueprintName = "HandCricketUITests"
-               ReferencedContainer = "container:HandCricket.xcodeproj">
+               BuildableName = "RoovixUITests.xctest"
+               BlueprintName = "RoovixUITests"
+               ReferencedContainer = "container:Roovix.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -109,9 +109,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
-            BuildableName = "HandCricket.app"
-            BlueprintName = "HandCricket"
-            ReferencedContainer = "container:HandCricket.xcodeproj">
+            BuildableName = "Roovix.app"
+            BlueprintName = "Roovix"
+            ReferencedContainer = "container:Roovix.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -128,9 +128,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
-            BuildableName = "HandCricket.app"
-            BlueprintName = "HandCricket"
-            ReferencedContainer = "container:HandCricket.xcodeproj">
+            BuildableName = "Roovix.app"
+            BlueprintName = "Roovix"
+            ReferencedContainer = "container:Roovix.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

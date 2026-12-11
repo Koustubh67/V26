@@ -1,4 +1,4 @@
-name: HandCricket
+name: Roovix
 options:
   bundleIdPrefix: com.zapp
   deploymentTarget:
@@ -19,11 +19,11 @@ packages:
     from: 12.0.0
 
 targets:
-  HandCricket:
+  Roovix:
     type: application
     platform: iOS
     sources:
-      - path: HandCricket
+      - path: Roovix
     dependencies:
       - package: Firebase
         product: FirebaseAuth
@@ -34,7 +34,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.zapp.testbuild
-        PRODUCT_NAME: HandCricket
+        PRODUCT_NAME: Roovix
         TARGETED_DEVICE_FAMILY: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
@@ -42,9 +42,9 @@ targets:
         ENABLE_PREVIEWS: YES
         OTHER_LDFLAGS: ["$(inherited)", "-ObjC"]
     info:
-      path: HandCricket/Info.plist
+      path: Roovix/Info.plist
       properties:
-        CFBundleDisplayName: Hand Cricket Pro
+        CFBundleDisplayName: Roovix
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen:
@@ -57,43 +57,43 @@ targets:
         CFBundleURLTypes:
           - CFBundleURLName: com.zapp.testbuild.join
             CFBundleURLSchemes:
-              - handcricket
+              - roovix
 
-  HandCricketTests:
+  RoovixTests:
     type: bundle.unit-test
     platform: iOS
     sources:
-      - path: HandCricketTests
+      - path: RoovixTests
     dependencies:
-      - target: HandCricket
+      - target: Roovix
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.zapp.testbuild.tests
 
-  HandCricketUITests:
+  RoovixUITests:
     type: bundle.ui-testing
     platform: iOS
     sources:
-      - path: HandCricketUITests
+      - path: RoovixUITests
     dependencies:
-      - target: HandCricket
+      - target: Roovix
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
         PRODUCT_BUNDLE_IDENTIFIER: com.zapp.testbuild.uitests
-        TEST_TARGET_NAME: HandCricket
+        TEST_TARGET_NAME: Roovix
 
 schemes:
-  HandCricket:
+  Roovix:
     build:
       targets:
-        HandCricket: all
-        HandCricketTests: [test]
-        HandCricketUITests: [test]
+        Roovix: all
+        RoovixTests: [test]
+        RoovixUITests: [test]
     test:
       targets:
-        - HandCricketTests
-        - HandCricketUITests
+        - RoovixTests
+        - RoovixUITests
     run:
       config: Debug

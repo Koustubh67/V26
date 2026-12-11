@@ -4,13 +4,10 @@ import WebKit
 
 /// Company page from Remote Config, shown after the splash. A system navigation bar carries the
 /// title; a Safari-style toolbar at the bottom has back / forward / home / reload.
+/// `AppState` owns the view model, so the page can start loading underneath the splash.
 struct PortalView: View {
     @EnvironmentObject private var appState: AppState
-    @StateObject private var viewModel: PortalViewModel
-
-    init(config: PortalConfig) {
-        _viewModel = StateObject(wrappedValue: PortalViewModel(config: config))
-    }
+    @ObservedObject var viewModel: PortalViewModel
 
     var body: some View {
         NavigationStack {
@@ -294,7 +291,7 @@ private struct PortalWebViewRepresentable: UIViewRepresentable {
         }
 
         func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
-            viewModel.syncNavigationState(from: webView)
+            viewModel.didFinish(in: webView)
         }
 
         func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) {
@@ -316,7 +313,8 @@ private struct PortalWebViewRepresentable: UIViewRepresentable {
 #if DEBUG
 struct PortalView_Previews: PreviewProvider {
     static var previews: some View {
-        PortalView(config: PortalConfig(url: URL(string: "https://www.apple.com")!, title: "Portal", allowedHost: nil))
+        PortalView(viewModel: PortalViewModel(config: PortalConfig(url: URL(string: "https://www.apple.com")!,
+                                                                   title: "Portal", allowedHost: nil)))
             .environmentObject(AppState())
             .preferredColorScheme(.dark)
     }

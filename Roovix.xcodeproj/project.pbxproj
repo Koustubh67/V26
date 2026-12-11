@@ -53,7 +53,7 @@
 		D08887992CF7FED36E01D394 /* ResultOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */; };
 		D151BAE02B16CDCFD7FA9297 /* HandGlyph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6740D878FF9143E7A0713C /* HandGlyph.swift */; };
 		DADE06E1248CE6E16E71EF4B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F81D750D06DF50F3D9367E89 /* OnboardingView.swift */; };
-		E09789CF102FC81A1CC267D1 /* HandCricketApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1691572138041B9EF4C962C0 /* HandCricketApp.swift */; };
+		E09789CF102FC81A1CC267D1 /* RoovixApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1691572138041B9EF4C962C0 /* RoovixApp.swift */; };
 		E5126F15A9043E3B563F8065 /* OnlineModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3EF0458EF0045A1DCCB8319 /* OnlineModels.swift */; };
 		E603364D39ADF3F633661C81 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */; };
 		EB96BDB70C46589C7264FBB2 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D39570304C68C5749454DD /* SoundEngine.swift */; };
@@ -67,14 +67,14 @@
 			containerPortal = AA0167B172DEF7A17C1C0ADB /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 21A5518CEA9ED6450208A9E3;
-			remoteInfo = HandCricket;
+			remoteInfo = Roovix;
 		};
 		F2D3A4A589ECBF8F9C06EFEE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = AA0167B172DEF7A17C1C0ADB /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 21A5518CEA9ED6450208A9E3;
-			remoteInfo = HandCricket;
+			remoteInfo = Roovix;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -87,16 +87,16 @@
 		0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalUITests.swift; sourceTree = "<group>"; };
 		1088CAB0BEB3521CC93D8EE5 /* ScorecardSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScorecardSheet.swift; sourceTree = "<group>"; };
 		112FD327A5E973A80D47F932 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		1691572138041B9EF4C962C0 /* HandCricketApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandCricketApp.swift; sourceTree = "<group>"; };
+		1691572138041B9EF4C962C0 /* RoovixApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoovixApp.swift; sourceTree = "<group>"; };
 		17819461296A3EB0A8DE7310 /* GameRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRulesTests.swift; sourceTree = "<group>"; };
 		2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
 		23E64C07B1DEAD9723FC37BB /* MatchesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesView.swift; sourceTree = "<group>"; };
 		27B5FD4827BBD037501F89AD /* HowToPlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToPlayView.swift; sourceTree = "<group>"; };
 		2A6740D878FF9143E7A0713C /* HandGlyph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGlyph.swift; sourceTree = "<group>"; };
 		2DD727A45EF28A759EF5357F /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
-		3A05597821D9FA6D7BDB82A2 /* HandCricketTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HandCricketTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A05597821D9FA6D7BDB82A2 /* RoovixTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RoovixTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3D86847592AB3F3BB05B39A2 /* OnlineFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFlowView.swift; sourceTree = "<group>"; };
-		428B1E486D515C6C1D59BD5D /* HandCricket.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HandCricket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		428B1E486D515C6C1D59BD5D /* Roovix.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Roovix.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		459BD9CF5C86B40F56A64428 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultOverlay.swift; sourceTree = "<group>"; };
 		4B8711B016F8BB245BDE5BA5 /* TossView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TossView.swift; sourceTree = "<group>"; };
@@ -128,7 +128,7 @@
 		E2B7A3930E08F64DA43A3028 /* BallChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallChip.swift; sourceTree = "<group>"; };
 		E3B6DBFCBBE2B0B15ADEDACD /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		E43A6576575622D70F2EE296 /* MatchesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesViewModel.swift; sourceTree = "<group>"; };
-		F19C3047B869868A33686A81 /* HandCricketUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HandCricketUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F19C3047B869868A33686A81 /* RoovixUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RoovixUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F7B85588A7D1FB27DB8B40EF /* GameRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRules.swift; sourceTree = "<group>"; };
 		F81860280D77632FC878A274 /* MatchRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRow.swift; sourceTree = "<group>"; };
 		F81D750D06DF50F3D9367E89 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
@@ -164,9 +164,9 @@
 		1366EFF953EA24FCC71A8AC5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				428B1E486D515C6C1D59BD5D /* HandCricket.app */,
-				3A05597821D9FA6D7BDB82A2 /* HandCricketTests.xctest */,
-				F19C3047B869868A33686A81 /* HandCricketUITests.xctest */,
+				428B1E486D515C6C1D59BD5D /* Roovix.app */,
+				3A05597821D9FA6D7BDB82A2 /* RoovixTests.xctest */,
+				F19C3047B869868A33686A81 /* RoovixUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -202,7 +202,7 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
-		76920B4C0B42CBE1CED0C38B /* HandCricket */ = {
+		76920B4C0B42CBE1CED0C38B /* Roovix */ = {
 			isa = PBXGroup;
 			children = (
 				459BD9CF5C86B40F56A64428 /* Info.plist */,
@@ -214,7 +214,7 @@
 				E6E99D9484275BC8E82140E5 /* ViewModels */,
 				693549E240421AACBA516E73 /* Views */,
 			);
-			path = HandCricket;
+			path = Roovix;
 			sourceTree = "<group>";
 		};
 		7ABAB8DE22EC25073FCBFEC9 /* Online */ = {
@@ -233,7 +233,7 @@
 			isa = PBXGroup;
 			children = (
 				112FD327A5E973A80D47F932 /* AppState.swift */,
-				1691572138041B9EF4C962C0 /* HandCricketApp.swift */,
+				1691572138041B9EF4C962C0 /* RoovixApp.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -247,25 +247,25 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		C72FCBAD6AC75D319E219F4E /* HandCricketTests */ = {
+		C72FCBAD6AC75D319E219F4E /* RoovixTests */ = {
 			isa = PBXGroup;
 			children = (
 				17819461296A3EB0A8DE7310 /* GameRulesTests.swift */,
 			);
-			path = HandCricketTests;
+			path = RoovixTests;
 			sourceTree = "<group>";
 		};
 		C8A54586D416DDF0DBF26094 = {
 			isa = PBXGroup;
 			children = (
-				76920B4C0B42CBE1CED0C38B /* HandCricket */,
-				C72FCBAD6AC75D319E219F4E /* HandCricketTests */,
-				C8B9BE1DEA0A039760A1FDCB /* HandCricketUITests */,
+				76920B4C0B42CBE1CED0C38B /* Roovix */,
+				C72FCBAD6AC75D319E219F4E /* RoovixTests */,
+				C8B9BE1DEA0A039760A1FDCB /* RoovixUITests */,
 				1366EFF953EA24FCC71A8AC5 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		C8B9BE1DEA0A039760A1FDCB /* HandCricketUITests */ = {
+		C8B9BE1DEA0A039760A1FDCB /* RoovixUITests */ = {
 			isa = PBXGroup;
 			children = (
 				77CB4F561FAF6D2D7D53AD40 /* GameFlowUITests.swift */,
@@ -273,7 +273,7 @@
 				CB285506260516623D8181DE /* OnlineFlowUITests.swift */,
 				0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */,
 			);
-			path = HandCricketUITests;
+			path = RoovixUITests;
 			sourceTree = "<group>";
 		};
 		D4D5C6B1F2CE6A5D8C968ED8 /* Core */ = {
@@ -322,9 +322,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		025CE1E400EF2BE6CFBB147E /* HandCricketTests */ = {
+		025CE1E400EF2BE6CFBB147E /* RoovixTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "HandCricketTests" */;
+			buildConfigurationList = 1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "RoovixTests" */;
 			buildPhases = (
 				80316C86BCB409A940A41F94 /* Sources */,
 			);
@@ -333,16 +333,16 @@
 			dependencies = (
 				52B4D5E1B6FE453C3C006419 /* PBXTargetDependency */,
 			);
-			name = HandCricketTests;
+			name = RoovixTests;
 			packageProductDependencies = (
 			);
-			productName = HandCricketTests;
-			productReference = 3A05597821D9FA6D7BDB82A2 /* HandCricketTests.xctest */;
+			productName = RoovixTests;
+			productReference = 3A05597821D9FA6D7BDB82A2 /* RoovixTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		21A5518CEA9ED6450208A9E3 /* HandCricket */ = {
+		21A5518CEA9ED6450208A9E3 /* Roovix */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "HandCricket" */;
+			buildConfigurationList = C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "Roovix" */;
 			buildPhases = (
 				596D44B51A57E2795B94451E /* Sources */,
 				C2090ECCDEF22735F3AA5972 /* Resources */,
@@ -352,19 +352,19 @@
 			);
 			dependencies = (
 			);
-			name = HandCricket;
+			name = Roovix;
 			packageProductDependencies = (
 				1365A9E472316A6B2D9E0426 /* FirebaseAuth */,
 				B3855C4C4419E73999D42521 /* FirebaseDatabase */,
 				15FDDEC407526E9B9476FB6F /* FirebaseRemoteConfig */,
 			);
-			productName = HandCricket;
-			productReference = 428B1E486D515C6C1D59BD5D /* HandCricket.app */;
+			productName = Roovix;
+			productReference = 428B1E486D515C6C1D59BD5D /* Roovix.app */;
 			productType = "com.apple.product-type.application";
 		};
-		337D005BD300A948AF54A0C7 /* HandCricketUITests */ = {
+		337D005BD300A948AF54A0C7 /* RoovixUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "HandCricketUITests" */;
+			buildConfigurationList = E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "RoovixUITests" */;
 			buildPhases = (
 				B06B0E3FF5B0E1318A7E7A5B /* Sources */,
 			);
@@ -373,11 +373,11 @@
 			dependencies = (
 				A6A2D0CE6B2280C57CBC3F86 /* PBXTargetDependency */,
 			);
-			name = HandCricketUITests;
+			name = RoovixUITests;
 			packageProductDependencies = (
 			);
-			productName = HandCricketUITests;
-			productReference = F19C3047B869868A33686A81 /* HandCricketUITests.xctest */;
+			productName = RoovixUITests;
+			productReference = F19C3047B869868A33686A81 /* RoovixUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -397,7 +397,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "HandCricket" */;
+			buildConfigurationList = 203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "Roovix" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -414,9 +414,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				21A5518CEA9ED6450208A9E3 /* HandCricket */,
-				025CE1E400EF2BE6CFBB147E /* HandCricketTests */,
-				337D005BD300A948AF54A0C7 /* HandCricketUITests */,
+				21A5518CEA9ED6450208A9E3 /* Roovix */,
+				025CE1E400EF2BE6CFBB147E /* RoovixTests */,
+				337D005BD300A948AF54A0C7 /* RoovixUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -445,7 +445,7 @@
 				704BA5F8B3BBDA260D7AC4E6 /* Confetti.swift in Sources */,
 				BECD43C9D42454ABC969A8CC /* FirebaseService.swift in Sources */,
 				75939FB3D3FBC8B915BF9771 /* GameRules.swift in Sources */,
-				E09789CF102FC81A1CC267D1 /* HandCricketApp.swift in Sources */,
+				E09789CF102FC81A1CC267D1 /* RoovixApp.swift in Sources */,
 				D151BAE02B16CDCFD7FA9297 /* HandGlyph.swift in Sources */,
 				165A9F02283DB99B23902034 /* Haptics.swift in Sources */,
 				9EA5BDEBE985ED6D1514208B /* HomeViewModel.swift in Sources */,
@@ -507,12 +507,12 @@
 /* Begin PBXTargetDependency section */
 		52B4D5E1B6FE453C3C006419 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 21A5518CEA9ED6450208A9E3 /* HandCricket */;
+			target = 21A5518CEA9ED6450208A9E3 /* Roovix */;
 			targetProxy = F2D3A4A589ECBF8F9C06EFEE /* PBXContainerItemProxy */;
 		};
 		A6A2D0CE6B2280C57CBC3F86 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 21A5518CEA9ED6450208A9E3 /* HandCricket */;
+			target = 21A5518CEA9ED6450208A9E3 /* Roovix */;
 			targetProxy = EF59F6F7BBB1059E9E70128A /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -531,7 +531,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandCricket.app/HandCricket";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Roovix.app/Roovix";
 			};
 			name = Release;
 		};
@@ -543,7 +543,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = HandCricket/Info.plist;
+				INFOPLIST_FILE = Roovix/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -553,7 +553,7 @@
 					"-ObjC",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild;
-				PRODUCT_NAME = HandCricket;
+				PRODUCT_NAME = Roovix;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -638,7 +638,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HandCricket.app/HandCricket";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Roovix.app/Roovix";
 			};
 			name = Debug;
 		};
@@ -709,7 +709,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = HandCricket/Info.plist;
+				INFOPLIST_FILE = Roovix/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -719,7 +719,7 @@
 					"-ObjC",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild;
-				PRODUCT_NAME = HandCricket;
+				PRODUCT_NAME = Roovix;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -738,7 +738,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.uitests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = HandCricket;
+				TEST_TARGET_NAME = Roovix;
 			};
 			name = Debug;
 		};
@@ -755,14 +755,14 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.uitests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = HandCricket;
+				TEST_TARGET_NAME = Roovix;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "HandCricketTests" */ = {
+		1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "RoovixTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				785260A97AEB1D225C4D2080 /* Debug */,
@@ -771,7 +771,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "HandCricket" */ = {
+		203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "Roovix" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3796A625BF8B1C9F48D3D6EA /* Debug */,
@@ -780,7 +780,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "HandCricket" */ = {
+		C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "Roovix" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				1A12A5111DB7F2A9264FD889 /* Debug */,
@@ -789,7 +789,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "HandCricketUITests" */ = {
+		E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "RoovixUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				F15DF65876CF5ED9680CDFC9 /* Debug */,

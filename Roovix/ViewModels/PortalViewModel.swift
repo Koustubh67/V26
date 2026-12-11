@@ -21,6 +21,10 @@ final class PortalViewModel: ObservableObject {
     /// Set by the web view bridge. Weak: SwiftUI owns the web view.
     weak var webView: WKWebView?
 
+    /// The first page has finished loading or failed, so the splash in front of it can lift.
+    private var firstLoadEnded = false
+    private var firstLoadWaiter: CheckedContinuation<Void, Never>?
+
     init(config: PortalConfig) {
         url = config.url
         title = config.title
@@ -86,14 +90,42 @@ final class PortalViewModel: ObservableObject {
         syncNavigationState(from: webView)
     }
 
+    func didFinish(in webView: WKWebView) {
+        syncNavigationState(from: webView)
+        endFirstLoad()
+    }
+
     func handleFailure(_ error: Error, in webView: WKWebView) {
         syncNavigationState(from: webView)
         isLoading = false
         let nsError = error as NSError
+        // A cancelled load is usually replaced by another (a redirect), which ends the wait itself.
         if nsError.domain == NSURLErrorDomain && nsError.code == NSURLErrorCancelled { return }
         // "Frame load interrupted": we cancelled the load on purpose (e.g. it opened in Safari).
         if nsError.domain == "WebKitErrorDomain" && nsError.code == 102 { return }
         errorMessage = Self.message(for: nsError)
+        endFirstLoad()
+    }
+
+    // MARK: Launch
+
+    /// Returns once the first page has finished loading or failed, or after `timeout` seconds,
+    /// whichever comes first. The splash stays up until then.
+    func waitForFirstLoad(timeout: TimeInterval) async {
+        guard !firstLoadEnded, timeout > 0 else { return }
+        await withCheckedContinuation { continuation in
+            firstLoadWaiter = continuation
+            Task {
+                try? await Task.sleep(nanoseconds: UInt64(timeout * 1_000_000_000))
+                self.endFirstLoad()
+            }
+        }
+    }
+
+    private func endFirstLoad() {
+        firstLoadEnded = true
+        firstLoadWaiter?.resume()
+        firstLoadWaiter = nil
     }
 
     private static func message(for error: NSError) -> String {

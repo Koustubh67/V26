@@ -1,4 +1,4 @@
-# Hand Cricket Pro
+# Roovix
 
 Native iOS (SwiftUI) take on the playground "finger cricket" game, built from
 [`gemini-code-1796891487156.md`](gemini-code-1796891487156.md) (the PRD). Modes:
@@ -6,7 +6,7 @@ Native iOS (SwiftUI) take on the playground "finger cricket" game, built from
 | Mode | Where it runs |
 | --- | --- |
 | **Quick Match**: Super Over (1 over, 1 wicket), live matchmaking. If nobody else is searching after 9–14 s, a stand-in player (the computer, with human-like timing) takes the match. | Firebase Realtime Database (stand-in plays on the device) |
-| **Friends**: private room, 6-digit code or `handcricket://join/123456` link, choice of match length | Firebase Realtime Database |
+| **Friends**: private room, 6-digit code or `roovix://join/123456` link, choice of match length | Firebase Realtime Database |
 | **Solo**: Rookie / Pro / Legend computer opponents (Legend learns your patterns) | Offline |
 | **Pass & Play**: two players on one iPhone, with a cover screen between turns | Offline |
 
@@ -36,7 +36,7 @@ handled by the deterministic client engine and `database.rules.json` instead (se
 
 ## Getting started
 
-1. Open `HandCricket.xcodeproj`, select the **HandCricket** target → *Signing & Capabilities*, and set
+1. Open `Roovix.xcodeproj`, select the **Roovix** target → *Signing & Capabilities*, and set
    your team. The bundle id is `com.zapp.testbuild`, matching `GoogleService-Info.plist`.
 2. Run on a simulator or device. Offline modes work immediately.
 3. Online modes need the security rules in `database.rules.json` (deployed to
@@ -51,7 +51,7 @@ handled by the deterministic client engine and `database.rules.json` instead (se
 - **Authentication → Anonymous**: enabled (verified working).
 - **Realtime Database**: `https://finger-cricket-d3e96-default-rtdb.firebaseio.com`. The downloaded
   `GoogleService-Info.plist` had no `DATABASE_URL`, so it was added to the copy in
-  `HandCricket/Resources/`. `FirebaseService` also falls back to this URL.
+  `Roovix/Resources/`. `FirebaseService` also falls back to this URL.
 - Accounts are anonymous only (no Sign in with Apple). Stats live on the device and are mirrored to
   `users/{uid}`; deleting the app starts a new anonymous player.
 - **Remote Config → company page.** Launch order: splash → company page (only if switched on) →
@@ -79,7 +79,7 @@ handled by the deterministic client engine and `database.rules.json` instead (se
 ## Architecture (MVVM)
 
 ```
-HandCricket/
+Roovix/
 ├── App/          AppState (root coordinator: stage, tabs, sheets, full-screen flows, deep links)
 ├── Game/         Pure domain model, no UI or Firebase
 │   ├── GameRules.swift    MatchState: deterministic rules engine (runs, wickets, wides, powers, forfeits)
@@ -158,7 +158,7 @@ match's deliveries.
 ```sh
 # Unit tests + offline end-to-end UI test (onboarding → How to play → Solo vs Legend → Pass & Play →
 # Friends → Matches → Profile + edit sheet)
-xcodebuild test -project HandCricket.xcodeproj -scheme HandCricket \
+xcodebuild test -project Roovix.xcodeproj -scheme Roovix \
   -destination 'platform=iOS Simulator,name=iPhone 16' \
   CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM=
 ```
@@ -168,7 +168,7 @@ console says. `PortalUITests` uses `-portalURL https://example.com` to switch it
 arguments only exist in Debug builds, and you can use `-portalURL` yourself to preview a page.
 
 The ad-hoc signing flags matter. A completely unsigned simulator build has no keychain access, and
-Firebase Auth then fails to sign in. UI-test screenshots are written to `/tmp/handcricket-uitest`.
+Firebase Auth then fails to sign in. UI-test screenshots are written to `/tmp/roovix-uitest`.
 
 ### Backend tests (local emulator only, never production)
 
@@ -188,14 +188,14 @@ rules. The Debug app connects to the emulator when launched with `-rtdbEmulatorH
 ```sh
 # Quick match: bot waits in the queue, the app pairs with it and hosts
 python3 tools/online_bot.py quick &
-TEST_RUNNER_RUN_ONLINE_TESTS=1 xcodebuild test ... -only-testing:HandCricketUITests/OnlineFlowUITests/testQuickMatchAgainstBot
+TEST_RUNNER_RUN_ONLINE_TESTS=1 xcodebuild test ... -only-testing:RoovixUITests/OnlineFlowUITests/testQuickMatchAgainstBot
 
 # Friends room: bot hosts 654321, the app joins
 python3 tools/online_bot.py host 654321 &
-TEST_RUNNER_RUN_ONLINE_TESTS=1 xcodebuild test ... -only-testing:HandCricketUITests/OnlineFlowUITests/testJoinFriendsRoomHostedByBot
+TEST_RUNNER_RUN_ONLINE_TESTS=1 xcodebuild test ... -only-testing:RoovixUITests/OnlineFlowUITests/testJoinFriendsRoomHostedByBot
 
 # Quiet queue: NO bot running, so a stand-in takes the match; also sends an emoji
-TEST_RUNNER_RUN_ONLINE_TESTS=1 xcodebuild test ... -only-testing:HandCricketUITests/OnlineFlowUITests/testQuickMatchFallsBackToStandIn
+TEST_RUNNER_RUN_ONLINE_TESTS=1 xcodebuild test ... -only-testing:RoovixUITests/OnlineFlowUITests/testQuickMatchFallsBackToStandIn
 ```
 
 The bot also throws two emoji per match, so the reactions path runs through the rules too.
@@ -206,7 +206,7 @@ Without `TEST_RUNNER_RUN_ONLINE_TESTS=1`, the online UI tests are skipped.
 cancels it) and runs Delete My Data end to end. Run it after deploying rules:
 
 ```sh
-TEST_RUNNER_RUN_LIVE_TESTS=1 xcodebuild test ... -only-testing:HandCricketUITests/LiveServerUITests
+TEST_RUNNER_RUN_LIVE_TESTS=1 xcodebuild test ... -only-testing:RoovixUITests/LiveServerUITests
 ```
 
 ### Other tools

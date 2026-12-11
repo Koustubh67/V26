@@ -1,10 +1,10 @@
 import XCTest
 
 /// End-to-end smoke tests that drive real matches and save screenshots for review.
-/// Screenshots go to $SCREENSHOT_DIR (default /tmp/handcricket-uitest).
+/// Screenshots go to $SCREENSHOT_DIR (default /tmp/roovix-uitest).
 class GameFlowUITests: XCTestCase {
     var app: XCUIApplication!
-    let shotDir = ProcessInfo.processInfo.environment["SCREENSHOT_DIR"] ?? "/tmp/handcricket-uitest"
+    let shotDir = ProcessInfo.processInfo.environment["SCREENSHOT_DIR"] ?? "/tmp/roovix-uitest"
 
     /// Arguments for this test class's app launch.
     /// `-portalOff YES` keeps the Remote Config company page out of the way (Debug builds only).

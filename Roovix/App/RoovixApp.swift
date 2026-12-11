@@ -10,7 +10,7 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
 }
 
 @main
-struct HandCricketApp: App {
+struct RoovixApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @StateObject private var appState = AppState()
 
@@ -33,20 +33,32 @@ struct RootView: View {
             // Same navy as the launch screen, so cross-fades between stages never show black.
             Theme.background.ignoresSafeArea()
 
-            switch appState.stage {
-            case .splash:
-                SplashView()
+            // The company page mounts as soon as Remote Config switches it on, underneath the
+            // splash, so it is already loaded and drawn when the splash fades away.
+            if let portal = appState.portalModel {
+                PortalView(viewModel: portal)
+                    .allowsHitTesting(appState.stage == .portal)
+                    .accessibilityHidden(appState.stage != .portal)
                     .transition(.opacity)
-            case let .portal(config):
-                PortalView(config: config)
-                    .transition(.opacity)
-            case .onboarding:
-                OnboardingView()
-                    .transition(.opacity)
-            case .main:
-                MainTabView()
-                    .transition(.opacity)
+                    .zIndex(0)
             }
+
+            Group {
+                switch appState.stage {
+                case .splash:
+                    SplashView()
+                        .transition(.opacity)
+                case .portal:
+                    EmptyView()   // shown above, so the web view isn't rebuilt when the splash lifts
+                case .onboarding:
+                    OnboardingView()
+                        .transition(.opacity)
+                case .main:
+                    MainTabView()
+                        .transition(.opacity)
+                }
+            }
+            .zIndex(1)
         }
         .fullScreenCover(item: $appState.activeFlow) { flow in
             FlowContainer(flow: flow)

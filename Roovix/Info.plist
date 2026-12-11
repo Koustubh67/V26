@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Hand Cricket Pro</string>
+	<string>Roovix</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -25,7 +25,7 @@
 			<string>com.zapp.testbuild.join</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>handcricket</string>
+				<string>roovix</string>
 			</array>
 		</dict>
 	</array>

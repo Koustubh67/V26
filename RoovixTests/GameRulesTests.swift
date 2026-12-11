@@ -1,5 +1,5 @@
 import XCTest
-@testable import HandCricket
+@testable import Roovix
 
 final class GameRulesTests: XCTestCase {
     private func move(_ n: Int, power: Bool = false) -> Move { Move(number: n, power: power) }

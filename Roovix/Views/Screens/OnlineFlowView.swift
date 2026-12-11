@@ -140,7 +140,7 @@ struct OnlineFlowView: View {
                 Text("Share this code")
                     .font(.display(28, .black))
                     .foregroundColor(Theme.textPrimary)
-                Text("Your friend opens Hand Cricket Pro, taps Join a room, and types it in.")
+                Text("Your friend opens Roovix, taps Join a room, and types it in.")
                     .font(.ui(14))
                     .foregroundColor(Theme.textSecondary)
                     .multilineTextAlignment(.center)

@@ -4,8 +4,8 @@ import SwiftUI
 final class AppState: ObservableObject {
     enum Stage: Equatable {
         case splash
-        /// Company page from Remote Config, shown between the splash and the game.
-        case portal(PortalConfig)
+        /// Company page from Remote Config (`portalModel`), shown between the splash and the game.
+        case portal
         case onboarding
         case main
     }
@@ -27,11 +27,14 @@ final class AppState: ObservableObject {
     }
 
     @Published var stage: Stage = .splash
-    /// The splash animation has finished but Remote Config is still loading.
+    /// The splash animation has finished but Remote Config or the company page is still loading.
     @Published private(set) var isFinishingLaunch = false
     @Published var tab: Tab = .play
     @Published var setupSheet: SetupSheet?
     @Published var activeFlow: ActiveFlow?
+    /// Company page, created as soon as Remote Config switches it on. The root view mounts it
+    /// underneath the splash, so the page downloads and draws while the splash is still showing.
+    @Published private(set) var portalModel: PortalViewModel?
 
     /// Flow to launch once the current setup sheet has finished dismissing.
     private var pendingFlow: ActiveFlow?
@@ -45,6 +48,11 @@ final class AppState: ObservableObject {
     /// A fresh install has no earlier values to fall back on, and its first fetch is slower,
     /// so it may wait longer (offline fails fast, so only a slow connection waits this long).
     private static let firstLaunchConfigTimeout: TimeInterval = 10
+    /// Longest the splash stays up waiting for the company page, counted from when the page
+    /// starts loading. A slower page then finishes loading on screen, under its own spinner.
+    private static let portalLoadTimeout: TimeInterval = 6
+    /// When the splash stops waiting for the company page.
+    private var portalReadyDeadline = Date.distantPast
 
     /// Starts the backend session (anonymous sign-in), fetches Remote Config and warms up
     /// audio/haptics while the splash animation plays.
@@ -54,23 +62,33 @@ final class AppState: ObservableObject {
         Haptics.shared.prepare()
         if launchConfig == nil {
             launchConfig = Task {
-                await RemoteConfigService.shared.loadPortal(timeout: Self.launchConfigTimeout,
-                                                            firstFetchTimeout: Self.firstLaunchConfigTimeout)
+                let portal = await RemoteConfigService.shared.loadPortal(timeout: Self.launchConfigTimeout,
+                                                                         firstFetchTimeout: Self.firstLaunchConfigTimeout)
+                // Start loading the page straight away, behind the splash.
+                if let portal, stage == .splash, portalModel == nil {
+                    portalReadyDeadline = Date().addingTimeInterval(Self.portalLoadTimeout)
+                    portalModel = PortalViewModel(config: portal)
+                }
+                return portal
             }
         }
     }
 
-    /// Called when the splash animation ends. Waits for Remote Config if it hasn't arrived yet,
-    /// then shows the company page when it is switched on, or goes straight into the app.
+    /// Called when the splash animation ends. Waits for Remote Config if it hasn't arrived yet and,
+    /// when the company page is switched on, for the page to load (up to `portalLoadTimeout`).
+    /// Then lifts the splash to reveal the page, or goes straight into the app.
     func finishSplash() {
         guard stage == .splash, !isFinishingLaunch else { return }
         isFinishingLaunch = true
         Task {
-            let portal = await launchConfig?.value
+            _ = await launchConfig?.value
+            if let portalModel {
+                await portalModel.waitForFirstLoad(timeout: portalReadyDeadline.timeIntervalSinceNow)
+            }
             isFinishingLaunch = false
             guard stage == .splash else { return }
-            if let portal {
-                withAnimation(.easeInOut(duration: 0.35)) { stage = .portal(portal) }
+            if portalModel != nil {
+                withAnimation(.easeInOut(duration: 0.35)) { stage = .portal }
             } else {
                 enterApp()
             }
@@ -85,6 +103,7 @@ final class AppState: ObservableObject {
 
     private func enterApp() {
         withAnimation(.easeInOut(duration: 0.35)) {
+            portalModel = nil
             stage = AppSettings.shared.hasOnboarded ? .main : .onboarding
         }
         consumePendingJoin()
@@ -146,10 +165,10 @@ final class AppState: ObservableObject {
         }
     }
 
-    // MARK: Deep links — handcricket://join/123456 or handcricket://join?code=123456
+    // MARK: Deep links — roovix://join/123456 or roovix://join?code=123456
 
     func handle(url: URL) {
-        guard url.scheme == "handcricket", url.host == "join" else { return }
+        guard url.scheme == "roovix", url.host == "join" else { return }
         let fromPath = url.pathComponents.first { $0.count == 6 && $0.allSatisfy(\.isNumber) }
         let fromQuery = URLComponents(url: url, resolvingAgainstBaseURL: false)?
             .queryItems?.first { $0.name == "code" }?.value
@@ -165,6 +184,6 @@ final class AppState: ObservableObject {
     }
 
     static func inviteMessage(code: String) -> String {
-        "🏏 I challenge you to Hand Cricket Pro! Join my room with code \(code)\nhandcricket://join/\(code)"
+        "🏏 I challenge you to Roovix! Join my room with code \(code)\nroovix://join/\(code)"
     }
 }
