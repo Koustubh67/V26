@@ -16,17 +16,16 @@
     "preset": "debug",
     "plist": "Config/Debug/GoogleService-Info.plist",
     "team": "",
-    "ownWords": [
-      "com.zapp"
-    ],
-    "purpose": "Dev build for recording the app video and screenshots on the Simulator. Not for App Store upload. It uses the dev bundle ID and the dev Firebase app; installing it replaces any other app with the same dev bundle ID. The simulator needs no signing team.",
+    "purpose": "Dev build for recording the app video and screenshots on the Simulator. Not for App Store upload. It uses the same bundle ID and Firebase app as the product build, so installing it replaces any copy of Roovix already on that simulator. The simulator needs no signing team.",
     "schemes": {
       "Roovix Demo": [
         "-demoData",
-        "-skipOnboarding"
+        "-skipOnboarding",
+        "-portalOff YES"
       ],
       "Roovix Fresh start": [
-        "-resetData"
+        "-resetData",
+        "-portalOff YES"
       ]
     },
     "extra": [
@@ -57,9 +56,6 @@
       "Signing is manual: under Signing & Capabilities, set your team and pick that profile for the **Roovix** target.",
       "Choose **Any iOS Device (arm64)**, then Product → Archive → Distribute App → App Store Connect.",
       "Fill in the listing with the asc tool from `../asc/` (add the API key, issuer ID and app ID to `asc/config.json` and put `AuthKey_<id>.p8` next to it, then run `asctool all` from the kit folder), or by hand from `../Metadata.md`."
-    ],
-    "notes": [
-      "> **Not ready to archive yet.** The bundle ID above and `Config/GoogleService-Info.plist` are placeholders until the client gives the registered bundle ID. The kit will be rebuilt with the real ones; don't archive this copy."
     ]
   },
   "screenshots": {

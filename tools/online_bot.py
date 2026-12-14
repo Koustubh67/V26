@@ -15,7 +15,7 @@ import urllib.error
 import urllib.request
 
 HOST = "http://127.0.0.1:9000"
-NS = "finger-cricket-d3e96-default-rtdb"
+NS = "roovix-bebe0-default-rtdb"
 BOT = "bot-rival"
 NAME = "RoboBowler"
 
@@ -24,8 +24,8 @@ def token(uid):
     def b64(obj):
         return base64.urlsafe_b64encode(json.dumps(obj).encode()).decode().rstrip("=")
     now = int(time.time())
-    payload = {"sub": uid, "user_id": uid, "iat": now, "exp": now + 3600, "aud": "finger-cricket-d3e96",
-               "iss": "https://securetoken.google.com/finger-cricket-d3e96",
+    payload = {"sub": uid, "user_id": uid, "iat": now, "exp": now + 3600, "aud": "roovix-bebe0",
+               "iss": "https://securetoken.google.com/roovix-bebe0",
                "firebase": {"sign_in_provider": "anonymous"}}
     return f"{b64({'alg': 'none', 'typ': 'JWT'})}.{b64(payload)}."
 

@@ -37,10 +37,13 @@ struct RootView: View {
             // Same navy as the launch screen, so cross-fades between stages never show black.
             Theme.background.ignoresSafeArea()
 
-            // The company page mounts as soon as Remote Config switches it on, underneath the
-            // splash, so it is already loaded and drawn when the splash fades away.
+            // The company page mounts at launch (from last launch's Remote Config values, or as
+            // soon as the fetch switches it on), underneath the splash, so it is already loaded
+            // and drawn when the splash fades away.
             if let portal = appState.portalModel {
                 PortalView(viewModel: portal)
+                    // A new address from the fetch replaces the model: start a fresh web view.
+                    .id(ObjectIdentifier(portal))
                     .allowsHitTesting(appState.stage == .portal)
                     .accessibilityHidden(appState.stage != .portal)
                     .transition(.opacity)

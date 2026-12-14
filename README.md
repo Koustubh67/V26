@@ -36,44 +36,65 @@ handled by the deterministic client engine and `database.rules.json` instead (se
 
 ## Getting started
 
-1. Put the Firebase configs in place (both are gitignored):
-   - `Config/Debug/GoogleService-Info.plist`: the dev iOS app, bundle id `com.zapp.testbuild`.
-   - `Config/Release/GoogleService-Info.plist`: the product iOS app. Until the client gives the
-     registered bundle id, this is a placeholder and Release uses `com.pending.roovix`.
+1. Put the Firebase config in place (gitignored). Debug and Release both use the one iOS app in
+   `roovix-bebe0`, bundle id `com.tuanhoanganh.roovix`, so `Config/Debug/GoogleService-Info.plist`
+   and `Config/Release/GoogleService-Info.plist` are the same file. Download it again with:
+
+   ```sh
+   firebase apps:sdkconfig IOS 1:281670053753:ios:bef8e01f6980b4eb9d89a8 --project roovix-bebe0
+   ```
 
    A build step copies the one for the current configuration into the app. Signing is manual;
    simulator builds need no team. For a device, set the team and profile under *Signing & Capabilities*.
 2. Run on a simulator or device. Offline modes work immediately.
 3. Online modes need the security rules in `database.rules.json` (deployed to
-   `finger-cricket-d3e96` on 2026-12-10). Re-deploy after changing them:
+   `roovix-bebe0` on 2026-12-14). Re-deploy after changing them:
 
    ```sh
-   firebase deploy --only database --project finger-cricket-d3e96
+   firebase deploy --only database --project roovix-bebe0
    ```
 
-### Firebase project checklist (`finger-cricket-d3e96`)
+### Firebase project checklist (`roovix-bebe0`)
 
 - **Authentication → Anonymous**: enabled (verified working).
-- **Realtime Database**: `https://finger-cricket-d3e96-default-rtdb.firebaseio.com`. The downloaded
-  `GoogleService-Info.plist` has no `DATABASE_URL`, so `FirebaseService` falls back to this URL.
+- **Realtime Database**: `https://roovix-bebe0-default-rtdb.firebaseio.com`. Both plists carry it as
+  `DATABASE_URL`; `FirebaseService` also keeps it as a fallback.
 - Accounts are anonymous only (no Sign in with Apple). Stats live on the device and are mirrored to
   `users/{uid}`; deleting the app starts a new anonymous player.
-- **Remote Config → company page.** Launch order: splash → company page (only if switched on) →
-  onboarding or the Play tab. The page has back / forward / home / reload and a **Continue** button
-  into the game. A parameter's default value applies in every country. Only `Portal` exists in the
-  console so far; the others are optional and fall back to the app's built-in values:
+- **Remote Config → company page.** Launch order: launch screen (app icon) → splash (app icon,
+  stays up until Firebase is ready) → company page (only if switched on) → onboarding or the Play
+  tab. The page is full screen with no top bar or status bar, and back / forward / home / reload
+  at the bottom. There is no Continue button: the page stays open, and only an unrecoverable error
+  on the main page closes it and carries on into the app:
+
+  | Main page response | What happens |
+  | --- | --- |
+  | HTTP 2xx | Shown |
+  | HTTP 3xx | Redirect followed in the page, even to another domain (that domain then stays in the app) |
+  | HTTP 4xx (404, 403…) | The server's page is shown; the player recovers with Back, Home or Reload |
+  | HTTP 5xx, or no response at all (offline, DNS, TLS, timeout) | Unrecoverable: the page closes and the app opens |
+
+  Errors in a page's images, scripts or embedded frames never close it. A parameter's default
+  value applies in every country. Only `Portal` exists in the console so far; the others are
+  optional and fall back to the app's built-in values:
 
   | Key | Type | Value |
   | --- | --- | --- |
   | `Portal` | Boolean | `true` shows the page; the app's default is `false` (skip it) |
   | `portal_url` | String | `https://` address; anything else is ignored. Built-in default: `https://roovix-app.xyz/privacy-gdpr/` |
-  | `portal_title` | String | Header title (optional; defaults to the domain) |
+  | `portal_title` | String | Not shown at the moment (the page has no top bar) |
   | `portal_allowed_host` | String | Domain kept in the app (optional; defaults to the URL's domain). Other links open in Safari |
 
-  The splash waits up to 4 s for the latest values; if it's slower or offline, the values from the
+  The splash also waits up to 5 s from launch for anonymous sign-in (instant for a returning
+  player). It waits up to 4 s for the latest values; if it's slower or offline, the values from the
   last launch are used. A fresh install has no earlier values, so its first launch may wait up to
   10 s (its first fetch also registers the install with Firebase). Release builds re-fetch at most every 15 minutes, so a change in the console
   reaches players on their next launch after that.
+
+  To keep launch quick, the page starts loading under the splash as soon as the app opens, using
+  the values from the last launch; if the fresh values switch it off or change its address, the
+  app follows them. The splash lifts once the page has drawn its content (web fonts and images
+  may still be arriving), after at least 1.2 s.
 
 > If you regenerate the project (`xcodegen generate`), the signing team in `project.yml` is empty,
 > so set it again in Xcode or add `DEVELOPMENT_TEAM` to `project.yml`.
@@ -137,7 +158,7 @@ Roovix/
 │   └── ProfileViewModel.swift        Profile tab, edit-profile draft, Delete My Data
 └── Views/        SwiftUI only: render view-model state and forward user intents
     ├── Components/   ModeStyle (each mode's colour + icon), AvatarView, MatchRow, Confetti, HandGlyph
-    ├── Screens/      Splash, PortalView (company page + Continue), MainTabView (floating tab bar), Play,
+    ├── Screens/      Splash, PortalView (company page), MainTabView (floating tab bar), Play,
     │                 Matches, Profile, HowToPlay, setup sheets, lobby
     └── Match/        MatchView, TossView, ResultOverlay
 ```
@@ -209,7 +230,7 @@ Firebase Auth then fails to sign in. UI-test screenshots are written to `/tmp/ro
 
 ```sh
 # 1. Start the Realtime Database emulator (needs Java 21)
-JAVA_HOME=/opt/homebrew/opt/openjdk@21 firebase emulators:start --only database --project finger-cricket-d3e96
+JAVA_HOME=/opt/homebrew/opt/openjdk@21 firebase emulators:start --only database --project roovix-bebe0
 
 # 2. Security-rules suite: 53 allow/deny checks. Loads database.rules.json into its own namespace.
 python3 tools/test_rules.py

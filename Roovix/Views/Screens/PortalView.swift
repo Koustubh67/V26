@@ -2,9 +2,9 @@ import SwiftUI
 import UIKit
 import WebKit
 
-/// Company page from Remote Config, shown after the splash. A system navigation bar carries the
-/// title and a Continue button into the game; a Safari-style toolbar at the bottom has
-/// back / forward / home / reload.
+/// Company page from Remote Config, shown after the splash. Full screen: no top bar and no
+/// status bar, and the page's own background fills the strip at the top. A Safari-style toolbar
+/// at the bottom has back / forward / home / reload.
 /// `AppState` owns the view model, so the page can start loading underneath the splash.
 struct PortalView: View {
     @EnvironmentObject private var appState: AppState
@@ -14,33 +14,26 @@ struct PortalView: View {
         NavigationStack {
             content
                 .overlay(alignment: .top) { progressBar }
-                .background(Theme.background.ignoresSafeArea())
-                .navigationBarTitleDisplayMode(.inline)
+                .background(pageColor.ignoresSafeArea())
+                .toolbar(.hidden, for: .navigationBar)
                 .toolbar { toolbarContent }
-                .toolbarBackground(Theme.surface, for: .navigationBar, .bottomBar)
-                .toolbarBackground(.visible, for: .navigationBar, .bottomBar)
-                .toolbarColorScheme(.dark, for: .navigationBar, .bottomBar)
+                .toolbarBackground(Theme.surface, for: .bottomBar)
+                .toolbarBackground(.visible, for: .bottomBar)
+                .toolbarColorScheme(.dark, for: .bottomBar)
         }
+        // Only once the splash has lifted: the page is mounted underneath it while it loads.
+        .statusBarHidden(appState.stage == .portal)
+    }
+
+    /// The page's background once it has loaded, so the strip above it matches; navy before that.
+    private var pageColor: Color {
+        viewModel.pageBackground.map { Color(uiColor: $0) } ?? Theme.background
     }
 
     // MARK: Bars
 
     @ToolbarContentBuilder
     private var toolbarContent: some ToolbarContent {
-        ToolbarItem(placement: .principal) {
-            titleView
-        }
-        ToolbarItem(placement: .navigationBarTrailing) {
-            Button {
-                Haptics.shared.impact(.medium)
-                appState.finishPortal()
-            } label: {
-                Text("Continue")
-                    .font(.ui(16, .bold))
-                    .foregroundColor(Theme.accent)
-            }
-            .accessibilityIdentifier("portal.continue")
-        }
         ToolbarItemGroup(placement: .bottomBar) {
             toolbarButton("chevron.left", "Back", enabled: viewModel.canGoBack, action: viewModel.goBack)
             Spacer()
@@ -50,36 +43,6 @@ struct PortalView: View {
             Spacer()
             toolbarButton("arrow.clockwise", "Reload", action: viewModel.reload)
         }
-    }
-
-    /// Page title, with the padlock and current domain underneath (or beside it, when the title
-    /// already is the domain).
-    private var titleView: some View {
-        VStack(spacing: 1) {
-            HStack(spacing: 5) {
-                if viewModel.hostSubtitle == nil { lockIcon }
-                Text(viewModel.title)
-                    .font(.ui(16, .bold))
-                    .foregroundColor(Theme.textPrimary)
-            }
-            if let host = viewModel.hostSubtitle {
-                HStack(spacing: 3) {
-                    lockIcon
-                    Text(host)
-                        .font(.ui(11, .semibold))
-                        .foregroundColor(Theme.textTertiary)
-                }
-            }
-        }
-        .lineLimit(1)
-        .minimumScaleFactor(0.8)
-        .accessibilityElement(children: .combine)
-    }
-
-    private var lockIcon: some View {
-        Image(systemName: "lock.fill")
-            .font(.system(size: 9, weight: .bold))
-            .foregroundColor(Theme.textTertiary)
     }
 
     private func toolbarButton(_ icon: String, _ label: String, enabled: Bool = true,
@@ -99,7 +62,7 @@ struct PortalView: View {
         .accessibilityLabel(label)
     }
 
-    /// Thin lime bar under the navigation bar while a page loads.
+    /// Thin yellow bar along the top of the safe area while a page loads.
     private var progressBar: some View {
         GeometryReader { proxy in
             Capsule()
@@ -119,16 +82,14 @@ struct PortalView: View {
     private var content: some View {
         ZStack {
             PortalWebViewRepresentable(viewModel: viewModel)
+                .ignoresSafeArea(edges: .top)
 
-            if let message = viewModel.errorMessage {
-                errorState(message)
-                    .transition(.opacity)
-            } else if !viewModel.hasContent {
+            // Errors never show here: 4xx pages render, and unrecoverable ones close the page.
+            if !viewModel.hasContent {
                 loadingState
                     .transition(.opacity)
             }
         }
-        .animation(.easeInOut(duration: 0.25), value: viewModel.errorMessage)
         .animation(.easeInOut(duration: 0.25), value: viewModel.hasContent)
     }
 
@@ -145,38 +106,6 @@ struct PortalView: View {
         .allowsHitTesting(false)
     }
 
-    private func errorState(_ message: String) -> some View {
-        VStack(spacing: 18) {
-            Image(systemName: "wifi.exclamationmark")
-                .font(.system(size: 30, weight: .bold))
-                .foregroundColor(Theme.accent)
-                .frame(width: 72, height: 72)
-                .background(Circle().fill(Theme.accent.opacity(0.12)))
-
-            VStack(spacing: 8) {
-                Text("Unable to load the page")
-                    .font(.display(20, .bold))
-                    .foregroundColor(Theme.textPrimary)
-                Text(message)
-                    .font(.ui(15))
-                    .foregroundColor(Theme.textSecondary)
-                    .multilineTextAlignment(.center)
-            }
-
-            Button {
-                Haptics.shared.tap()
-                viewModel.reload()
-            } label: {
-                Label("Try again", systemImage: "arrow.clockwise")
-            }
-            .buttonStyle(SecondaryButtonStyle(height: 48))
-            .frame(maxWidth: 200)
-        }
-        .padding(32)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Theme.background)
-    }
-
 }
 
 // MARK: - UIViewRepresentable bridge
@@ -191,6 +120,12 @@ private struct PortalWebViewRepresentable: UIViewRepresentable {
     func makeUIView(context: Context) -> WKWebView {
         let config = WKWebViewConfiguration()
         config.allowsInlineMediaPlayback = true
+        // Reports when each page has drawn its content, so the splash can lift without waiting
+        // for every web font and image.
+        config.userContentController.addUserScript(WKUserScript(source: PortalViewModel.contentReadyScript,
+                                                                injectionTime: .atDocumentEnd,
+                                                                forMainFrameOnly: true))
+        config.userContentController.add(context.coordinator, name: PortalViewModel.contentReadyMessage)
 
         let webView = WKWebView(frame: .zero, configuration: config)
         webView.navigationDelegate = context.coordinator
@@ -211,18 +146,30 @@ private struct PortalWebViewRepresentable: UIViewRepresentable {
 
     static func dismantleUIView(_ webView: WKWebView, coordinator: Coordinator) {
         coordinator.stopObserving()
+        // The content controller holds its message handler strongly; let the coordinator go.
+        webView.configuration.userContentController.removeScriptMessageHandler(forName: PortalViewModel.contentReadyMessage)
         webView.stopLoading()
         webView.navigationDelegate = nil
         webView.uiDelegate = nil
     }
 
     @MainActor
-    final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate {
+    final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate, WKScriptMessageHandler {
         private let viewModel: PortalViewModel
         private var observations: [NSKeyValueObservation] = []
+        /// A main-page load has started but not yet committed. A new main-frame request the page
+        /// makes in this window (not a tap) is a redirect: HTTP 3xx, or the page sending itself on.
+        private var mainFrameLoadPending = false
 
         init(viewModel: PortalViewModel) {
             self.viewModel = viewModel
+        }
+
+        /// `PortalViewModel.contentReadyScript`: the page has drawn its content.
+        func userContentController(_ userContentController: WKUserContentController,
+                                   didReceive message: WKScriptMessage) {
+            guard message.name == PortalViewModel.contentReadyMessage else { return }
+            viewModel.didDrawContent(topColorCSS: message.body as? String ?? "")
         }
 
         /// KVO catches what delegate callbacks miss: load progress, and back/forward changes made
@@ -252,20 +199,28 @@ private struct PortalWebViewRepresentable: UIViewRepresentable {
 
         // MARK: Navigation policy
 
-        /// Your own domain stays in the app over `https`; everything else (other sites, `tel:`,
-        /// `mailto:`, App Store links) opens outside the app.
+        /// Your own domain stays in the app over `https`, and redirects are followed in the app
+        /// wherever they lead. Everything else (other sites, `tel:`, `mailto:`, App Store links)
+        /// opens outside the app.
         func webView(_ webView: WKWebView,
                      decidePolicyFor navigationAction: WKNavigationAction) async -> WKNavigationActionPolicy {
             guard let url = navigationAction.request.url else { return .cancel }
 
             let scheme = url.scheme?.lowercased() ?? ""
+            let isWeb = scheme == "https" || scheme == "http"
             if scheme == "about" || scheme == "blob" || scheme == "data" {
                 return .allow
             }
 
             // Embedded frames (videos, maps, widgets) may load from other web domains.
             if !(navigationAction.targetFrame?.isMainFrame ?? true) {
-                return (scheme == "https" || scheme == "http") ? .allow : .cancel
+                return isWeb ? .allow : .cancel
+            }
+
+            // HTTP 3xx: keep the page open and follow the redirect, even to another domain.
+            if mainFrameLoadPending, navigationAction.navigationType == .other, isWeb {
+                viewModel.didRedirect(to: url)
+                return .allow
             }
 
             if scheme == "https", viewModel.isAllowedDomain(url) {
@@ -274,6 +229,19 @@ private struct PortalWebViewRepresentable: UIViewRepresentable {
 
             UIApplication.shared.open(url, options: [:], completionHandler: nil)
             return .cancel
+        }
+
+        /// The main page's HTTP status: 2xx and 4xx are shown (3xx never gets here, it is
+        /// followed). 5xx is unrecoverable, so the page closes and the app carries on.
+        func webView(_ webView: WKWebView,
+                     decidePolicyFor navigationResponse: WKNavigationResponse) async -> WKNavigationResponsePolicy {
+            if navigationResponse.isForMainFrame,
+               let status = (navigationResponse.response as? HTTPURLResponse)?.statusCode,
+               status >= 500 {
+                viewModel.didReceiveServerError(statusCode: status)
+                return .cancel
+            }
+            return .allow
         }
 
         /// `target="_blank"` links and `window.open`: same rule, but load in this web view.
@@ -295,24 +263,29 @@ private struct PortalWebViewRepresentable: UIViewRepresentable {
         // MARK: Navigation progress
 
         func webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!) {
+            mainFrameLoadPending = true
             viewModel.syncNavigationState(from: webView)
         }
 
         func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
+            mainFrameLoadPending = false
             viewModel.didCommit(in: webView)
         }
 
         func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+            mainFrameLoadPending = false
             viewModel.didFinish(in: webView)
         }
 
         func webView(_ webView: WKWebView, didFail navigation: WKNavigation!, withError error: Error) {
+            mainFrameLoadPending = false
             viewModel.handleFailure(error, in: webView)
         }
 
         func webView(_ webView: WKWebView,
                      didFailProvisionalNavigation navigation: WKNavigation!,
                      withError error: Error) {
+            mainFrameLoadPending = false
             viewModel.handleFailure(error, in: webView)
         }
 

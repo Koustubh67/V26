@@ -53,34 +53,81 @@ final class AppState: ObservableObject {
     private static let portalLoadTimeout: TimeInterval = 6
     /// When the splash stops waiting for the company page.
     private var portalReadyDeadline = Date.distantPast
+    /// Longest the splash waits for anonymous sign-in, counted from launch. Runs alongside the
+    /// Remote Config fetch, so it only adds time when sign-in is the slower of the two.
+    private static let signInTimeout: TimeInterval = 5
+    /// When the splash stops waiting for sign-in.
+    private var signInDeadline = Date.distantPast
+    /// Company page that hit an unrecoverable error this launch.
+    private var failedPortal: PortalConfig?
 
     /// Starts the backend session (anonymous sign-in), fetches Remote Config and warms up
     /// audio/haptics while the splash animation plays.
     func bootstrap() {
+        if signInDeadline == .distantPast { signInDeadline = Date().addingTimeInterval(Self.signInTimeout) }
         FirebaseService.shared.start()
         SoundEngine.shared.start()
         Haptics.shared.prepare()
         if launchConfig == nil {
             launchConfig = Task {
-                let portal = await RemoteConfigService.shared.loadPortal(timeout: Self.launchConfigTimeout,
-                                                                         firstFetchTimeout: Self.firstLaunchConfigTimeout)
-                // Start loading the page straight away, behind the splash.
-                if let portal, stage == .splash, portalModel == nil {
-                    portalReadyDeadline = Date().addingTimeInterval(Self.portalLoadTimeout)
-                    portalModel = PortalViewModel(config: portal)
+                let service = RemoteConfigService.shared
+                // Last launch's page starts loading at once, behind the splash, while the latest
+                // values are fetched. A fresh install has none, so it waits for the fetch.
+                if let cached = await service.cachedPortal() {
+                    loadPortalBehindSplash(cached)
+                }
+                let portal = await service.loadPortal(timeout: Self.launchConfigTimeout,
+                                                      firstFetchTimeout: Self.firstLaunchConfigTimeout)
+                // The latest values win: they may switch the page off or change its address.
+                if portal != portalModel?.config {
+                    if let portal {
+                        loadPortalBehindSplash(portal)
+                    } else if stage == .splash {
+                        portalModel = nil
+                    }
                 }
                 return portal
             }
         }
     }
 
-    /// Called when the splash animation ends. Waits for Remote Config if it hasn't arrived yet and,
-    /// when the company page is switched on, for the page to load (up to `portalLoadTimeout`).
-    /// Then lifts the splash to reveal the page, or goes straight into the app.
+    /// Mounts the company page underneath the splash so it loads and draws before the splash lifts.
+    private func loadPortalBehindSplash(_ portal: PortalConfig) {
+        // A page that already failed this launch isn't tried again (the fetch can repeat it).
+        guard stage == .splash, portal != failedPortal else { return }
+        portalReadyDeadline = Date().addingTimeInterval(Self.portalLoadTimeout)
+        let model = PortalViewModel(config: portal)
+        model.onUnrecoverableError = { [weak self, weak model] in
+            guard let self, let model else { return }
+            self.closePortalAfterError(model)
+        }
+        portalModel = model
+    }
+
+    /// The company page hit an unrecoverable error (HTTP 5xx, offline, DNS, TLS, timeout): close it
+    /// and carry on into the app. Behind the splash, the splash then lifts straight into the app.
+    private func closePortalAfterError(_ model: PortalViewModel) {
+        guard portalModel === model else { return }
+        failedPortal = model.config
+        switch stage {
+        case .splash:
+            portalModel = nil
+        case .portal:
+            enterApp()
+        case .onboarding, .main:
+            break
+        }
+    }
+
+    /// Called when the splash animation ends. Waits until Firebase is ready: anonymous sign-in (up
+    /// to `signInTimeout`), Remote Config and, when the company page is switched on, the page's
+    /// first load (up to `portalLoadTimeout`). Then lifts the splash to reveal the page, or goes
+    /// straight into the app.
     func finishSplash() {
         guard stage == .splash, !isFinishingLaunch else { return }
         isFinishingLaunch = true
         Task {
+            await FirebaseService.shared.waitForSignIn(timeout: signInDeadline.timeIntervalSinceNow)
             _ = await launchConfig?.value
             if let portalModel {
                 await portalModel.waitForFirstLoad(timeout: portalReadyDeadline.timeIntervalSinceNow)
@@ -93,12 +140,6 @@ final class AppState: ObservableObject {
                 enterApp()
             }
         }
-    }
-
-    /// Continue on the company page.
-    func finishPortal() {
-        guard case .portal = stage else { return }
-        enterApp()
     }
 
     private func enterApp() {

@@ -6,7 +6,7 @@ Paste into App Store Connect → App Information and version 1.0, or push it wit
 |---|---|
 | Name (30) | Roovix [6] (not yet checked for availability in App Store Connect) |
 | Subtitle (30) | Hand cricket, online & solo [27] (en-GB only; other locales empty) |
-| Category | Games (game subcategories: Sports, Casual) |
+| Category | Sports (primary). Apple's guidance is that games use Games, so App Review may ask to switch back |
 | Price | Free (no ads, no in-app purchases) |
 | Age rating | 4+ expected. Answer the questionnaire: no objectionable content; online matches show other players' chosen display names and fixed emoji reactions |
 | Privacy Policy URL | https://roovix-app.xyz/privacy-policy/ |
@@ -57,10 +57,15 @@ MORE
 No sign-up: you play as a guest from the first launch. Delete my data removes your profile, stats and match history from the phone and from our servers. No ads and no in-app purchases.
 ```
 
-**What's New (1.0)**
+**What's New** [280] (`asc/release_notes.json`, en-US; other locales fall back to it. App Store Connect doesn't take What's New on a first release, so it shows from the next update.)
 
 ```
-First release.
+Welcome to Roovix, hand cricket on your iPhone.
+
+• Quick Match: a fast one-over Super Over, online.
+• Friends: open a private room and share the 6-digit code or invite link.
+• Solo: take on Rookie, Pro or Legend, who learns your patterns.
+• Pass & Play: two players on one iPhone.
 ```
 
 ## Screenshots

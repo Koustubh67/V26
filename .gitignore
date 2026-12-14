@@ -12,3 +12,6 @@ xcuserdata/
 /asc/screenshots/
 /asc/config.json
 /asc/AuthKey_*.p8
+
+# Firebase emulator logs
+*-debug.log

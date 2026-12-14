@@ -6,7 +6,7 @@ Record with the **Debug** folder only. The demo player **Sam_Sixes** (40 career 
 
 1. Open `Debug/Roovix.xcodeproj` in Xcode 16.4 or later. Wait for the Swift packages (Firebase) to finish downloading.
 2. Top bar: pick the **Roovix Demo** scheme and an **iPhone 16 Pro Max** or **iPhone 17 Pro Max** simulator (6.9", the App Store size).
-3. Press **Run** (⌘R). After the splash, a privacy web page may appear (it is switched on remotely); tap **Continue**. The app has no tracking prompt.
+3. Press **Run** (⌘R). Both schemes skip the company web page that can be switched on remotely, so the app opens straight after the splash. The app has no tracking prompt.
 4. You land on the **Play** tab. Keep the sound on if you want bat, ball and crowd noise in the clip; it can be switched off under **Profile** → **Settings**.
 5. The app is always dark; there's no appearance to choose.
 

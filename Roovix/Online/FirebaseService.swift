@@ -9,8 +9,8 @@ import FirebaseDatabase
 final class FirebaseService: ObservableObject {
     static let shared = FirebaseService()
 
-    /// The downloaded GoogleService-Info.plist had no DATABASE_URL, so keep a fallback.
-    static let fallbackDatabaseURL = "https://finger-cricket-d3e96-default-rtdb.firebaseio.com"
+    /// Used only if GoogleService-Info.plist has no DATABASE_URL.
+    static let fallbackDatabaseURL = "https://roovix-bebe0-default-rtdb.firebaseio.com"
 
     enum AuthState: Equatable {
         case idle
@@ -81,6 +81,18 @@ final class FirebaseService: ObservableObject {
             handleSignedIn(user)
         } else {
             signInAnonymously()
+        }
+    }
+
+    /// Returns once anonymous sign-in has finished (signed in or failed), or after `timeout`
+    /// seconds, whichever comes first. A returning player is already signed in, so this is instant.
+    func waitForSignIn(timeout: TimeInterval) async {
+        let deadline = Date().addingTimeInterval(timeout)
+        while Date() < deadline {
+            switch authState {
+            case .signedIn, .failed: return
+            case .idle, .signingIn: try? await Task.sleep(nanoseconds: 100_000_000)
+            }
         }
     }
 

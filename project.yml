@@ -5,22 +5,18 @@ options:
   createIntermediateGroups: true
   developmentLanguage: en
 
-# Debug and Release differ only in APP_BUNDLE_ID. Release is a placeholder until the client
-# gives the registered bundle ID (never invent one). Each configuration's Firebase plist lives in
-# Config/<configuration>/ (gitignored) and is copied into the app at build time.
+# Debug and Release share one bundle ID and one Firebase iOS app (roovix-bebe0). Each
+# configuration's copy of its GoogleService-Info.plist lives in Config/<configuration>/ (gitignored)
+# and is copied into the app at build time.
 settings:
   base:
+    APP_BUNDLE_ID: com.tuanhoanganh.roovix
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "1.0.0"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_STRICT_CONCURRENCY: minimal
     CODE_SIGN_STYLE: Manual
     "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]": "-"
-  configs:
-    Debug:
-      APP_BUNDLE_ID: com.zapp.testbuild
-    Release:
-      APP_BUNDLE_ID: com.pending.roovix
 
 packages:
   Firebase:
@@ -68,6 +64,8 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen:
           UIColorName: LaunchBackground
+          # Centred on the whole screen; SplashView draws it at the same size and spot.
+          UIImageName: LaunchIcon
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
         UIUserInterfaceStyle: Dark

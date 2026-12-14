@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exercise database.rules.json against the local RTDB emulator (never production).
 
-Usage: firebase emulators:start --only database --project finger-cricket-d3e96   (any project id works)
+Usage: firebase emulators:start --only database --project roovix-bebe0   (any project id works)
        python3 tools/test_rules.py
 
 The script loads ../database.rules.json into its own emulator namespace and wipes that namespace

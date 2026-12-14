@@ -19,7 +19,7 @@ struct PortalConfig: Equatable {
 /// | --------------------- | ------- | ---------------------------------------------------------------- |
 /// | `Portal`              | Boolean | Show the company page after the splash                           |
 /// | `portal_url`          | String  | `https://` address of the page (optional, see `defaultPortalURL`) |
-/// | `portal_title`        | String  | Title in the page's header (optional, defaults to the host)      |
+/// | `portal_title`        | String  | Not shown at the moment (the page has no top bar)                |
 /// | `portal_allowed_host` | String  | Domain allowed in-app (optional, defaults to the URL's own)      |
 @MainActor
 final class RemoteConfigService {
@@ -60,20 +60,40 @@ final class RemoteConfigService {
 
     private init() {}
 
+    /// The page from the values an earlier launch fetched, readable before this launch's fetch
+    /// finishes, so it can start loading straight away. `nil` on a fresh install or when the page
+    /// was off.
+    func cachedPortal() async -> PortalConfig? {
+        if let override = Self.debugOverride() { return override }
+        let remoteConfig = self.remoteConfig
+        // Saved values are read from disk in the background at startup; wait for them.
+        await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
+            remoteConfig.ensureInitialized { _ in continuation.resume() }
+        }
+        guard remoteConfig.lastFetchTime != nil else { return nil }
+        return currentPortal()
+    }
+
+    /// Debug-only launch arguments: `-portalOff YES` (UI tests) or `-portalURL https://…`.
+    /// `nil` means no override; `.some(nil)` means the page is forced off.
+    private static func debugOverride() -> PortalConfig?? {
+        #if DEBUG
+        let defaults = UserDefaults.standard
+        if defaults.bool(forKey: "portalOff") { return .some(nil) }
+        if let preview = defaults.string(forKey: "portalURL") {
+            return .some(makePortal(enabled: true, url: preview, title: "", allowedHost: ""))
+        }
+        #endif
+        return nil
+    }
+
     /// Fetches and activates the latest values, then returns the company page to show (or `nil`).
     ///
     /// Waits at most `timeout` seconds when values from an earlier launch are cached (a slow fetch
     /// then applies from the next launch). A fresh install has nothing cached, and its first fetch
     /// also has to register the install with Firebase, so it may wait up to `firstFetchTimeout`.
     func loadPortal(timeout: TimeInterval, firstFetchTimeout: TimeInterval) async -> PortalConfig? {
-        #if DEBUG
-        // Debug-only launch arguments: `-portalOff YES` (UI tests) or `-portalURL https://…`.
-        let defaults = UserDefaults.standard
-        if defaults.bool(forKey: "portalOff") { return nil }
-        if let preview = defaults.string(forKey: "portalURL") {
-            return Self.makePortal(enabled: true, url: preview, title: "", allowedHost: "")
-        }
-        #endif
+        if let override = Self.debugOverride() { return override }
 
         let remoteConfig = self.remoteConfig
         let hasCachedValues = remoteConfig.lastFetchTime != nil
