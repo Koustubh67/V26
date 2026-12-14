@@ -16,7 +16,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
+               BlueprintIdentifier = "7A22480CB8EE849F86D0ECC0"
                BuildableName = "Roovix.app"
                BlueprintName = "Roovix"
                ReferencedContainer = "container:Roovix.xcodeproj">
@@ -30,7 +30,7 @@
             buildForAnalyzing = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "025CE1E400EF2BE6CFBB147E"
+               BlueprintIdentifier = "BA5CDAD2A76176CCB8FD9F9D"
                BuildableName = "RoovixTests.xctest"
                BlueprintName = "RoovixTests"
                ReferencedContainer = "container:Roovix.xcodeproj">
@@ -44,7 +44,7 @@
             buildForAnalyzing = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "337D005BD300A948AF54A0C7"
+               BlueprintIdentifier = "107FD50E3BA14E3D84131332"
                BuildableName = "RoovixUITests.xctest"
                BlueprintName = "RoovixUITests"
                ReferencedContainer = "container:Roovix.xcodeproj">
@@ -61,7 +61,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
+            BlueprintIdentifier = "7A22480CB8EE849F86D0ECC0"
             BuildableName = "Roovix.app"
             BlueprintName = "Roovix"
             ReferencedContainer = "container:Roovix.xcodeproj">
@@ -73,7 +73,7 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "025CE1E400EF2BE6CFBB147E"
+               BlueprintIdentifier = "BA5CDAD2A76176CCB8FD9F9D"
                BuildableName = "RoovixTests.xctest"
                BlueprintName = "RoovixTests"
                ReferencedContainer = "container:Roovix.xcodeproj">
@@ -84,7 +84,7 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "337D005BD300A948AF54A0C7"
+               BlueprintIdentifier = "107FD50E3BA14E3D84131332"
                BuildableName = "RoovixUITests.xctest"
                BlueprintName = "RoovixUITests"
                ReferencedContainer = "container:Roovix.xcodeproj">
@@ -108,7 +108,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
+            BlueprintIdentifier = "7A22480CB8EE849F86D0ECC0"
             BuildableName = "Roovix.app"
             BlueprintName = "Roovix"
             ReferencedContainer = "container:Roovix.xcodeproj">
@@ -127,12 +127,14 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "21A5518CEA9ED6450208A9E3"
+            BlueprintIdentifier = "7A22480CB8EE849F86D0ECC0"
             BuildableName = "Roovix.app"
             BlueprintName = "Roovix"
             ReferencedContainer = "container:Roovix.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </ProfileAction>
    <AnalyzeAction
       buildConfiguration = "Debug">

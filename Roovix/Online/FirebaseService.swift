@@ -58,6 +58,8 @@ final class FirebaseService: ObservableObject {
 
     static func configure() {
         if FirebaseApp.app() == nil { FirebaseApp.configure() }
+        // Debug `-resetData`: a fresh install also means a new anonymous player.
+        if LaunchOptions.resetData { try? Auth.auth().signOut() }
     }
 
     // MARK: Startup

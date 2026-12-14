@@ -1,0 +1,324 @@
+{
+ "shots": [
+  "play",
+  "match",
+  "solo",
+  "pass-play",
+  "matches",
+  "profile"
+ ],
+ "locales": {
+  "ar-SA": [
+   "العب كريكيت اليد\nفي أي وقت ومكان",
+   "اختر رقمك.\nواهزم منافسك.",
+   "من المبتدئ\nإلى الأسطورة",
+   "لاعبان معًا\nعلى iPhone واحد",
+   "كل مباراة\nكرة بكرة",
+   "تابع مستواك\nوإحصاءات مسيرتك"
+  ],
+  "ca": [
+   "Juga al cricket de mà\nquan i on vulguis",
+   "Tria un número.\nGuanya el rival.",
+   "De Rookie\na Legend",
+   "Dos jugadors,\nun sol iPhone",
+   "Cada partit,\nbola a bola",
+   "Segueix la teva forma\ni la teva trajectòria"
+  ],
+  "cs": [
+   "Hraj kriket na prsty\nkdykoli a kdekoli",
+   "Vyber číslo.\nPoraz soupeře.",
+   "Od úrovně Rookie\npo úroveň Legend",
+   "Dva hráči,\njeden iPhone",
+   "Každý zápas,\nmíček po míčku",
+   "Sleduj svou formu\na statistiky kariéry"
+  ],
+  "da": [
+   "Spil håndcricket\nhvor og når du vil",
+   "Vælg et tal.\nSlå din modstander.",
+   "Fra Rookie\ntil Legend",
+   "To spillere,\nén iPhone",
+   "Hver kamp,\nbold for bold",
+   "Følg din form\nog dine karrieretal"
+  ],
+  "de-DE": [
+   "Spiel Hand-Cricket\nwann und wo du willst",
+   "Zahl wählen.\nGegner schlagen.",
+   "Von Rookie\nbis Legend",
+   "Zwei Spieler,\nein iPhone",
+   "Jedes Match,\nBall für Ball",
+   "Form und Karriere\nimmer im Blick"
+  ],
+  "el": [
+   "Κρίκετ με τα χέρια\nόπου και όποτε θες",
+   "Διάλεξε αριθμό.\nΝίκησε τον αντίπαλο.",
+   "Από Rookie\nέως Legend",
+   "Δύο παίκτες,\nένα iPhone",
+   "Κάθε αγώνας,\nμπάλα προς μπάλα",
+   "Δες τη φόρμα σου\nκαι τα στατιστικά σου"
+  ],
+  "en-AU": [
+   "Play hand cricket\nany time, anywhere",
+   "Pick a number.\nBeat your rival.",
+   "From Rookie\nto Legend",
+   "Two players,\none iPhone",
+   "Every match,\nball by ball",
+   "Track your form\nand career stats"
+  ],
+  "en-CA": [
+   "Play hand cricket\nany time, anywhere",
+   "Pick a number.\nBeat your rival.",
+   "From Rookie\nto Legend",
+   "Two players,\none iPhone",
+   "Every match,\nball by ball",
+   "Track your form\nand career stats"
+  ],
+  "en-GB": [
+   "Play hand cricket\nany time, anywhere",
+   "Pick a number.\nBeat your rival.",
+   "From Rookie\nto Legend",
+   "Two players,\none iPhone",
+   "Every match,\nball by ball",
+   "Track your form\nand career stats"
+  ],
+  "en-US": [
+   "Play hand cricket\nanytime, anywhere",
+   "Pick a number.\nBeat your rival.",
+   "From Rookie\nto Legend",
+   "Two players,\none iPhone",
+   "Every match,\nball by ball",
+   "Track your form\nand career stats"
+  ],
+  "es-ES": [
+   "Cricket de mano,\ndonde y cuando quieras",
+   "Elige un número.\nGana a tu rival.",
+   "De Rookie\na Legend",
+   "Dos jugadores,\nun solo iPhone",
+   "Cada partido,\nbola a bola",
+   "Tu estado de forma\ny tus estadísticas"
+  ],
+  "es-MX": [
+   "Juega cricket de mano\ncuando y donde sea",
+   "Elige un número.\nVence a tu rival.",
+   "De Rookie\na Legend",
+   "Dos jugadores,\nun mismo iPhone",
+   "Cada partido,\nbola por bola",
+   "Sigue tu nivel\ny tus estadísticas"
+  ],
+  "fi": [
+   "Pelaa käsikrikettiä\nmissä ja milloin vain",
+   "Valitse numero.\nVoita vastustaja.",
+   "Rookie-tasolta\nLegend-tasolle",
+   "Kaksi pelaajaa,\nyksi iPhone",
+   "Jokainen ottelu\npallo pallolta",
+   "Seuraa pelivirettäsi\nja uratilastojasi"
+  ],
+  "fr-CA": [
+   "Le cricket à la main,\noù et quand tu veux",
+   "Choisis un chiffre.\nBats ton adversaire.",
+   "De Rookie\nà Legend",
+   "Deux joueurs,\nun seul iPhone",
+   "Chaque partie,\nlancer par lancer",
+   "Ta forme et tes\nstats de carrière"
+  ],
+  "fr-FR": [
+   "Le cricket à la main,\npartout, tout le temps",
+   "Choisissez un chiffre.\nBattez votre rival.",
+   "De Rookie\nà Legend",
+   "Deux joueurs,\nun seul iPhone",
+   "Chaque match,\nballe par balle",
+   "Votre forme et vos\nstats de carrière"
+  ],
+  "he": [
+   "שחקו קריקט ידיים\nבכל זמן ובכל מקום",
+   "בחרו מספר.\nנצחו את היריב.",
+   "מטירון\nועד אגדה",
+   "שני שחקנים,\niPhone אחד",
+   "כל משחק,\nכדור אחר כדור",
+   "עקבו אחרי הכושר\nוסטטיסטיקת הקריירה"
+  ],
+  "hi": [
+   "Play hand cricket\nany time, anywhere",
+   "Pick a number.\nBeat your rival.",
+   "From Rookie\nto Legend",
+   "Two players,\none iPhone",
+   "Every match,\nball by ball",
+   "Track your form\nand career stats"
+  ],
+  "hr": [
+   "Igraj kriket prstima\nbilo kad, bilo gdje",
+   "Odaberi broj.\nPobijedi suparnika.",
+   "Od razine Rookie\ndo razine Legend",
+   "Dva igrača,\njedan iPhone",
+   "Svaka utakmica,\nloptu po loptu",
+   "Prati svoju formu\ni statistiku karijere"
+  ],
+  "hu": [
+   "Játssz kézikrikettet\nbárhol, bármikor",
+   "Válassz egy számot,\ngyőzd le ellenfeled!",
+   "A Rookie szinttől\na Legend szintig",
+   "Két játékos,\negy iPhone",
+   "Minden meccs\nlabdáról labdára",
+   "Kövesd a formádat\nés a statisztikáidat"
+  ],
+  "id": [
+   "Main kriket tangan\nkapan pun, di mana pun",
+   "Pilih angka.\nKalahkan lawanmu.",
+   "Dari Rookie\nhingga Legend",
+   "Dua pemain,\nsatu iPhone",
+   "Setiap laga,\nbola demi bola",
+   "Pantau performamu\ndan statistik karier"
+  ],
+  "it": [
+   "Cricket con le mani,\nquando e dove vuoi",
+   "Scegli un numero.\nBatti l'avversario.",
+   "Da Rookie\na Legend",
+   "Due giocatori,\nun solo iPhone",
+   "Ogni partita,\npalla dopo palla",
+   "Forma e statistiche\ndella tua carriera"
+  ],
+  "ja": [
+   "ハンドクリケットを\nいつでもどこでも",
+   "数字を選んで\nライバルに勝とう",
+   "ルーキーから\nレジェンドまで",
+   "1台のiPhoneで\nふたりで対戦",
+   "すべての試合を\n1球ずつ振り返る",
+   "調子と通算成績を\nチェックしよう"
+  ],
+  "ko": [
+   "핸드 크리켓을\n언제 어디서나",
+   "숫자를 고르고\n라이벌을 이기세요",
+   "루키부터\n레전드까지",
+   "iPhone 한 대로\n둘이서 대결",
+   "모든 경기 기록을\n공 하나하나까지",
+   "폼과 통산 기록을\n한눈에 확인하세요"
+  ],
+  "ms": [
+   "Main kriket tangan\nbila-bila masa sahaja",
+   "Pilih nombor.\nTewaskan lawan anda.",
+   "Dari Rookie\nhingga Legend",
+   "Dua pemain,\nsatu iPhone",
+   "Setiap perlawanan,\nbola demi bola",
+   "Jejaki prestasi\ndan statistik kerjaya"
+  ],
+  "nl-NL": [
+   "Speel handcricket,\naltijd en overal",
+   "Kies een getal.\nVersla je rivaal.",
+   "Van Rookie\ntot Legend",
+   "Twee spelers,\néén iPhone",
+   "Elke wedstrijd,\nbal voor bal",
+   "Volg je vorm en\ncarrièrestatistieken"
+  ],
+  "no": [
+   "Spill håndcricket\nnår og hvor du vil",
+   "Velg et tall.\nSlå motstanderen.",
+   "Fra Rookie\ntil Legend",
+   "To spillere,\nén iPhone",
+   "Hver kamp,\nball for ball",
+   "Følg formen din\nog karrieretallene"
+  ],
+  "pl": [
+   "Krykiet na palce\nzawsze i wszędzie",
+   "Wybierz liczbę.\nPokonaj rywala.",
+   "Od poziomu Rookie\ndo poziomu Legend",
+   "Dwóch graczy,\njeden iPhone",
+   "Każdy mecz,\npiłka po piłce",
+   "Śledź swoją formę\ni statystyki kariery"
+  ],
+  "pt-BR": [
+   "Jogue críquete de mão\nquando e onde quiser",
+   "Escolha um número.\nVença seu rival.",
+   "Do Rookie\naté o Legend",
+   "Dois jogadores,\num só iPhone",
+   "Cada partida,\nbola a bola",
+   "Acompanhe sua fase\ne números da carreira"
+  ],
+  "pt-PT": [
+   "Joga críquete de mão\nquando e onde quiseres",
+   "Escolhe um número.\nVence o teu rival.",
+   "Do Rookie\naté ao Legend",
+   "Dois jogadores,\num único iPhone",
+   "Cada jogo,\nbola a bola",
+   "Segue a tua forma\ne números da carreira"
+  ],
+  "ro": [
+   "Joacă crichet cu mâna\noricând, oriunde",
+   "Alege un număr.\nÎnvinge-ți rivalul.",
+   "De la Rookie\nla Legend",
+   "Doi jucători,\nun singur iPhone",
+   "Fiecare meci,\nminge cu minge",
+   "Urmărește-ți forma și\nstatisticile carierei"
+  ],
+  "ru": [
+   "Крикет на пальцах —\nгде и когда угодно",
+   "Выбери число.\nОбыграй соперника.",
+   "От Rookie\nдо Legend",
+   "Два игрока,\nодин iPhone",
+   "Каждый матч —\nмяч за мячом",
+   "Следи за формой\nи статистикой карьеры"
+  ],
+  "sk": [
+   "Hraj kriket na prsty\nkedykoľvek a kdekoľvek",
+   "Vyber si číslo.\nPoraz súpera.",
+   "Od úrovne Rookie\npo úroveň Legend",
+   "Dvaja hráči,\njeden iPhone",
+   "Každý zápas\nloptu po lopte",
+   "Sleduj svoju formu\na štatistiky kariéry"
+  ],
+  "sv": [
+   "Spela handcricket\nnär och var du vill",
+   "Välj ett tal.\nSlå din motståndare.",
+   "Från Rookie\ntill Legend",
+   "Två spelare,\nen iPhone",
+   "Varje match,\nboll för boll",
+   "Följ din form\noch karriärstatistik"
+  ],
+  "th": [
+   "เล่นคริกเก็ตมือ\nได้ทุกที่ทุกเวลา",
+   "เลือกตัวเลข\nเอาชนะคู่แข่ง",
+   "จากมือใหม่\nสู่ตำนาน",
+   "ผู้เล่น 2 คน\niPhone 1 เครื่อง",
+   "ทุกแมตช์\nแบบลูกต่อลูก",
+   "ติดตามฟอร์ม\nและสถิติตลอดอาชีพ"
+  ],
+  "tr": [
+   "El kriketi oyna\nher zaman, her yerde",
+   "Bir sayı seç.\nRakibini yen.",
+   "Rookie, Pro ve\nLegend seni bekliyor",
+   "İki oyuncu,\ntek iPhone",
+   "Her maçın her topu\nkayıt altında",
+   "Formunu ve kariyer\nistatistiklerini izle"
+  ],
+  "uk": [
+   "Крикет на пальцях —\nбудь-де й будь-коли",
+   "Обери число.\nПереможи суперника.",
+   "Від Rookie\nдо Legend",
+   "Два гравці,\nодин iPhone",
+   "Кожен матч —\nм’яч за м’ячем",
+   "Стеж за формою\nі статистикою кар’єри"
+  ],
+  "vi": [
+   "Chơi cricket bằng tay\nmọi lúc, mọi nơi",
+   "Chọn một số.\nĐánh bại đối thủ.",
+   "Từ Rookie\nđến Legend",
+   "Hai người chơi,\nmột chiếc iPhone",
+   "Mọi trận đấu,\ntừng quả bóng",
+   "Theo dõi phong độ\nvà thống kê sự nghiệp"
+  ],
+  "zh-Hans": [
+   "随时随地\n畅玩手指板球",
+   "选个数字\n击败对手",
+   "从新秀\n到传奇",
+   "两人对战\n只需一台 iPhone",
+   "每场比赛\n逐球回顾",
+   "追踪状态\n查看生涯数据"
+  ],
+  "zh-Hant": [
+   "隨時隨地\n暢玩手指板球",
+   "選個數字\n擊敗對手",
+   "從新秀\n到傳奇",
+   "兩人對戰\n只要一支 iPhone",
+   "每場比賽\n逐球回顧",
+   "掌握狀態\n與生涯戰績"
+  ]
+ }
+}

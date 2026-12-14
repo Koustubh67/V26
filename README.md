@@ -36,8 +36,13 @@ handled by the deterministic client engine and `database.rules.json` instead (se
 
 ## Getting started
 
-1. Open `Roovix.xcodeproj`, select the **Roovix** target → *Signing & Capabilities*, and set
-   your team. The bundle id is `com.zapp.testbuild`, matching `GoogleService-Info.plist`.
+1. Put the Firebase configs in place (both are gitignored):
+   - `Config/Debug/GoogleService-Info.plist`: the dev iOS app, bundle id `com.zapp.testbuild`.
+   - `Config/Release/GoogleService-Info.plist`: the product iOS app. Until the client gives the
+     registered bundle id, this is a placeholder and Release uses `com.pending.roovix`.
+
+   A build step copies the one for the current configuration into the app. Signing is manual;
+   simulator builds need no team. For a device, set the team and profile under *Signing & Capabilities*.
 2. Run on a simulator or device. Offline modes work immediately.
 3. Online modes need the security rules in `database.rules.json` (deployed to
    `finger-cricket-d3e96` on 2026-12-10). Re-deploy after changing them:
@@ -50,8 +55,7 @@ handled by the deterministic client engine and `database.rules.json` instead (se
 
 - **Authentication → Anonymous**: enabled (verified working).
 - **Realtime Database**: `https://finger-cricket-d3e96-default-rtdb.firebaseio.com`. The downloaded
-  `GoogleService-Info.plist` had no `DATABASE_URL`, so it was added to the copy in
-  `Roovix/Resources/`. `FirebaseService` also falls back to this URL.
+  `GoogleService-Info.plist` has no `DATABASE_URL`, so `FirebaseService` falls back to this URL.
 - Accounts are anonymous only (no Sign in with Apple). Stats live on the device and are mirrored to
   `users/{uid}`; deleting the app starts a new anonymous player.
 - **Remote Config → company page.** Launch order: splash → company page (only if switched on) →
@@ -73,6 +77,37 @@ handled by the deterministic client engine and `database.rules.json` instead (se
 
 > If you regenerate the project (`xcodegen generate`), the signing team in `project.yml` is empty,
 > so set it again in Xcode or add `DEVELOPMENT_TEAM` to `project.yml`.
+
+### Debug launch arguments
+
+Debug builds only (`Roovix/Core/LaunchOptions.swift`); Release ignores them.
+
+| Argument | Effect |
+| --- | --- |
+| `-demoData` | Demo player **Sam_Sixes** with career stats and 10 matches (real scorecards, made by the rules engine). Reloaded at every launch. |
+| `-skipOnboarding` | Opens straight on the Play tab |
+| `-resetData` | Starts like a fresh install: local data cleared and a new anonymous player |
+| `-portalOff YES` / `-portalURL https://…` | Company page off, or on with a preview address |
+| `-rtdbEmulatorHost 127.0.0.1` | Use the local Realtime Database emulator |
+
+### Release kit
+
+`release-kit.json` describes the hand-over kit; `release-kit-tools/README.md` is the full guide.
+
+```sh
+# Store screenshots: raw captures on a 1206×2622 simulator, then framed for 39 locales
+TEST_RUNNER_SCREENSHOT_DIR="$PWD/docs/app-store/raw" xcodebuild test -project Roovix.xcodeproj \
+  -scheme Roovix -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
+  -only-testing:RoovixUITests/StoreShotsUITests
+swift scripts/make-store-screenshots.swift docs/app-store/raw docs/app-store/captions.json asc/screenshots 1206x2622
+
+# Build Roovix-Release-Kit/ (Debug/, Production/, asc/, Metadata.md, Video-Steps.md)
+python3 release-kit-tools/release_kit.py .
+```
+
+Listing sources: `docs/release-kit/metadata.md`, `docs/release-kit/video-steps.md`, `asc/` (run
+`LC_ALL=en_US.UTF-8 bash ~/.asctool/scripts/validate.sh`; without a UTF-8 locale it counts bytes
+and wrongly fails non-Latin keywords).
 
 ---
 

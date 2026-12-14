@@ -301,9 +301,19 @@ final class ProfileStore: ObservableObject {
         if let data = try? JSONEncoder().encode(recentMatches) { defaults.set(data, forKey: historyKey) }
     }
 
+    #if DEBUG
+    /// Debug `-demoData` only (see `DemoData`): replaces the local profile and history.
+    func replaceForDemo(profile: PlayerProfile, history: [MatchSummary]) {
+        self.profile = profile
+        recentMatches = history
+        persistLocal()
+    }
+    #endif
+
     /// Called after sign-in. Keeps whichever copy has more matches recorded and pushes the result.
     func merge(remote: PlayerProfile?) {
-        if let remote, remote.stats.matchesPlayed >= profile.stats.matchesPlayed {
+        // The demo player always wins, so every video take starts from the same data.
+        if let remote, remote.stats.matchesPlayed >= profile.stats.matchesPlayed, !LaunchOptions.demoData {
             profile = remote
             persistLocal()
         }

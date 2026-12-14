@@ -14,6 +14,10 @@ struct RoovixApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @StateObject private var appState = AppState()
 
+    init() {
+        LaunchOptions.applyAtLaunch()
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()

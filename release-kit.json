@@ -1,0 +1,69 @@
+{
+  "app": "Roovix",
+  "spec": "project.yml",
+  "kitDir": "Roovix-Release-Kit",
+  "plistDest": "Config/GoogleService-Info.plist",
+  "rewrite": {
+    "Config/$CONFIGURATION/": "Config/",
+    "Config/$(CONFIGURATION)/": "Config/"
+  },
+  "docs": {
+    "Metadata.md": "docs/release-kit/metadata.md",
+    "Video-Steps.md": "docs/release-kit/video-steps.md"
+  },
+  "debug": {
+    "config": "Debug",
+    "preset": "debug",
+    "plist": "Config/Debug/GoogleService-Info.plist",
+    "team": "",
+    "ownWords": [
+      "com.zapp"
+    ],
+    "purpose": "Dev build for recording the app video and screenshots on the Simulator. Not for App Store upload. It uses the dev bundle ID and the dev Firebase app; installing it replaces any other app with the same dev bundle ID. The simulator needs no signing team.",
+    "schemes": {
+      "Roovix Demo": [
+        "-demoData",
+        "-skipOnboarding"
+      ],
+      "Roovix Fresh start": [
+        "-resetData"
+      ]
+    },
+    "extra": [
+      "Roovix.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved"
+    ],
+    "steps": [
+      "Pick the **Roovix Demo** scheme and an iPhone simulator, then press Run. The demo player loads at every launch and the introduction is skipped.",
+      "Pick **Roovix Fresh start** to start like a fresh install (introduction, empty history). It keeps nothing between launches.",
+      "Follow `../Video-Steps.md` for the shot list. Unit and UI tests run from the **Roovix** scheme (⌘U)."
+    ],
+    "info": {}
+  },
+  "production": {
+    "config": "Release",
+    "preset": "release",
+    "plist": "Config/Release/GoogleService-Info.plist",
+    "team": "",
+    "dropTargets": [
+      "RoovixTests",
+      "RoovixUITests"
+    ],
+    "extra": [
+      "Roovix.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved"
+    ],
+    "purpose": "Product build for archiving and uploading to App Store Connect.",
+    "steps": [
+      "In the Apple Developer account, register the App ID with the bundle ID listed above (no App Group or extra capabilities are needed), then create an App Store distribution profile for it.",
+      "Signing is manual: under Signing & Capabilities, set your team and pick that profile for the **Roovix** target.",
+      "Choose **Any iOS Device (arm64)**, then Product → Archive → Distribute App → App Store Connect.",
+      "Fill in the listing with the asc tool from `../asc/` (add the API key, issuer ID and app ID to `asc/config.json` and put `AuthKey_<id>.p8` next to it, then run `asctool all` from the kit folder), or by hand from `../Metadata.md`."
+    ],
+    "notes": [
+      "> **Not ready to archive yet.** The bundle ID above and `Config/GoogleService-Info.plist` are placeholders until the client gives the registered bundle ID. The kit will be rebuilt with the real ones; don't archive this copy."
+    ]
+  },
+  "screenshots": {
+    "from": "asc",
+    "to": "asc"
+  }
+}

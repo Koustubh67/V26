@@ -3,7 +3,8 @@ import UIKit
 import WebKit
 
 /// Company page from Remote Config, shown after the splash. A system navigation bar carries the
-/// title; a Safari-style toolbar at the bottom has back / forward / home / reload.
+/// title and a Continue button into the game; a Safari-style toolbar at the bottom has
+/// back / forward / home / reload.
 /// `AppState` owns the view model, so the page can start loading underneath the splash.
 struct PortalView: View {
     @EnvironmentObject private var appState: AppState
@@ -28,6 +29,17 @@ struct PortalView: View {
     private var toolbarContent: some ToolbarContent {
         ToolbarItem(placement: .principal) {
             titleView
+        }
+        ToolbarItem(placement: .navigationBarTrailing) {
+            Button {
+                Haptics.shared.impact(.medium)
+                appState.finishPortal()
+            } label: {
+                Text("Continue")
+                    .font(.ui(16, .bold))
+                    .foregroundColor(Theme.accent)
+            }
+            .accessibilityIdentifier("portal.continue")
         }
         ToolbarItemGroup(placement: .bottomBar) {
             toolbarButton("chevron.left", "Back", enabled: viewModel.canGoBack, action: viewModel.goBack)

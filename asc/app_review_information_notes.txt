@@ -1,0 +1,52 @@
+1. HOW TO SEE THE APP'S CORE FEATURE IN 2 MINUTES
+
+No account, sign-in or demo credentials are needed. The app signs in
+anonymously by itself.
+
+1. Launch. If a web page appears after the splash (our company's
+   privacy page, switched on remotely), tap "Continue".
+2. On the introduction, tap "Skip" (or "Next", "Next", "Let's play").
+3. On the Play tab, scroll to "More ways to play" and tap "Solo".
+   Choose "Legend", keep "Super Over", then tap "Start match".
+4. The toss: tap "Odd" or "Even", then pick a number from 1 to 6. If
+   you win the toss, tap "Bat first" or "Bowl first".
+5. Each ball: tap a number from 1 to 6 before the shot clock runs out.
+   The batter scores their number unless both pick the same number,
+   which is out. A Super Over is 6 balls and 1 wicket per side.
+6. When the match ends, tap "Back to home".
+7. "Matches" tab: tap any match for its ball-by-ball scorecard.
+   "Profile" tab: career stats, settings and "Delete my data".
+8. Online: "Find a match" on the Quick Match card pairs you with another
+   player who is searching. If nobody is searching after about 10
+   seconds, a computer-controlled stand-in takes the match, so the
+   player is never left waiting. "Friends" > "Host a room" shows a
+   6-digit code that a second device enters with "Join a room".
+9. "Pass & Play" is two players on one device. A cover screen hides
+   each player's number until both have picked.
+
+2. FUNCTION AND TARGET AUDIENCE
+
+A casual game for anyone who knows hand cricket (also called finger
+cricket or odd-even) from the school playground, and for cricket fans
+who want a quick match against a friend, a stranger or the computer.
+
+3. EXTERNAL SERVICES
+
+- Firebase Authentication (Google): anonymous sign-in only. No email,
+  phone number or other personal details are collected.
+- Firebase Realtime Database (Google): matchmaking, private rooms and
+  the moves of online matches; the player's chosen display name,
+  avatar and game stats, stored under the anonymous ID.
+- Firebase Remote Config (Google): whether to show our company page
+  after launch, and its address.
+No ads, no analytics SDK, no tracking, no location access and no AI
+service. "Delete my data" (Profile tab) deletes the player's profile,
+stats and history on the device and on the server.
+
+4. REGIONAL DIFFERENCES
+
+None. Every mode works the same in every country.
+
+5. IN-APP PURCHASE
+
+None. The app is free, with no ads.

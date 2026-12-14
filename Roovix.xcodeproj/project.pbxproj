@@ -7,346 +7,353 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		02AB93F2F1F4AF5BB9A7E734 /* OnlineFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D86847592AB3F3BB05B39A2 /* OnlineFlowView.swift */; };
-		0911B089E2A1F7EEDE4BC7EE /* SetupSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD84425E3E90AB0E6D73239 /* SetupSheets.swift */; };
-		0973C1791961CAD538AEDC14 /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD9F13520CFB300F33937C4 /* PlayView.swift */; };
-		0B5ACC9BD41C5F2730A3970C /* MatchSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A9A9076B82BF2BEC1C2AFB /* MatchSetup.swift */; };
-		0D4CC095487E8130E5AFE835 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF1033C7DF845A5BCBC2B1A /* AppSettings.swift */; };
-		1105AB0B7D8F0444F3CCC14D /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE7726A727CDE6B492BA4312 /* SplashView.swift */; };
-		1355737679B1957DDD6DE541 /* MatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55AAEE22BE902A86DE90D680 /* MatchViewModel.swift */; };
-		165A9F02283DB99B23902034 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045ECF2E314BE9EF6A10CEAE /* Haptics.swift */; };
-		2068CE0C821CFAA429111390 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6F7A74172B229A1C31AF4AE7 /* Assets.xcassets */; };
-		26935552FF644A1CF7C40C3E /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 908BAD6279B612FF32E1EB3A /* ProfileStore.swift */; };
-		269383B0804EAEE5D6A6DCAD /* MatchRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F81860280D77632FC878A274 /* MatchRow.swift */; };
-		2B737C8719D7F3DD070A4149 /* PortalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776CD82490510C432AF7671E /* PortalViewModel.swift */; };
-		2C0B1E2F5BF9023BF4596EF6 /* LiveServerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF9A007A128040B0906049B3 /* LiveServerUITests.swift */; };
-		315AA890D4058CC302891D90 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = 15FDDEC407526E9B9476FB6F /* FirebaseRemoteConfig */; };
-		321167DAD0ACB9BCE62ECB24 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 1365A9E472316A6B2D9E0426 /* FirebaseAuth */; };
-		32C058CA86F905F50CD54F8D /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B43E0DCF8BD2309C7F04A2C1 /* ProfileView.swift */; };
-		3430C71DF36E54BCF3FBD67E /* OnlineLobbyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4B1E6B0F2177A17A49B7301 /* OnlineLobbyViewModel.swift */; };
-		3582C3D6958222CEC3AFD877 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D487A6EA8B7782BBF5166643 /* ProfileViewModel.swift */; };
-		3A34A8648416FE12C9452A24 /* RemoteConfigService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E9FE07056AE4602239EED34 /* RemoteConfigService.swift */; };
-		3ABDD70C8CC86817C4BCB3EA /* AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C69796A3C481CB3B0EC8DCE9 /* AvatarView.swift */; };
-		3DFD9A7346F03B6F89F4EEF8 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = B3855C4C4419E73999D42521 /* FirebaseDatabase */; };
-		4E0F2DFE8E4E82797D56871E /* PortalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */; };
-		508FEA09928AA491180B2102 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09CB8505BC682631DC671552 /* Theme.swift */; };
-		5DC87C846C6313634124D904 /* BallChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2B7A3930E08F64DA43A3028 /* BallChip.swift */; };
-		5FF5A4AAC398346650044C47 /* MatchmakingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0ABCD6E47126B6FD4048EA6 /* MatchmakingService.swift */; };
-		6EEA49F58AE1E692DAB5447A /* OnlineRoom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08898CBA67DA86FED5C2AA22 /* OnlineRoom.swift */; };
-		704BA5F8B3BBDA260D7AC4E6 /* Confetti.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95581CB27A30AACD22C79761 /* Confetti.swift */; };
-		71401878E91104FFB0E35CAD /* MatchesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E43A6576575622D70F2EE296 /* MatchesViewModel.swift */; };
-		75939FB3D3FBC8B915BF9771 /* GameRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7B85588A7D1FB27DB8B40EF /* GameRules.swift */; };
-		7F42BFB35342D01EC5AC31D1 /* ScorecardSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1088CAB0BEB3521CC93D8EE5 /* ScorecardSheet.swift */; };
-		83F0C27E1955948762F9C2DB /* GameRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17819461296A3EB0A8DE7310 /* GameRulesTests.swift */; };
-		86EC369CB18DEB7EDAE0584F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E3B6DBFCBBE2B0B15ADEDACD /* GoogleService-Info.plist */; };
-		8AC4C58051B492B52BACB78E /* PortalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F23EC2CFDACE92FDB43C38 /* PortalView.swift */; };
-		8F5771CC94DD7418E0E469A4 /* TacticalAI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9294E414A0EB79849DF0A5EC /* TacticalAI.swift */; };
-		9A4091AEC4C82CABF91EB003 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 112FD327A5E973A80D47F932 /* AppState.swift */; };
-		9E97102CF7075EF4CF505E9A /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD727A45EF28A759EF5357F /* MatchView.swift */; };
-		9EA5BDEBE985ED6D1514208B /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35C52D3CB6655D6B9CD9600 /* HomeViewModel.swift */; };
-		A2094970DF47E4F3158AD53A /* TossView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B8711B016F8BB245BDE5BA5 /* TossView.swift */; };
-		A3F25BBC54FBB05D76165FBA /* HowToPlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B5FD4827BBD037501F89AD /* HowToPlayView.swift */; };
-		ACFC0A2327B33672B6EAB63A /* MatchesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E64C07B1DEAD9723FC37BB /* MatchesView.swift */; };
-		B01940A37C6870F0F0FDEDEA /* OnlineFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB285506260516623D8181DE /* OnlineFlowUITests.swift */; };
-		BECD43C9D42454ABC969A8CC /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03C36AD3A5ADF60FF7005F33 /* FirebaseService.swift */; };
-		CA48F19B070D26D2F52E58B5 /* Reaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A5ABC6D87734549D07A809 /* Reaction.swift */; };
-		D08887992CF7FED36E01D394 /* ResultOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */; };
-		D151BAE02B16CDCFD7FA9297 /* HandGlyph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A6740D878FF9143E7A0713C /* HandGlyph.swift */; };
-		DADE06E1248CE6E16E71EF4B /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F81D750D06DF50F3D9367E89 /* OnboardingView.swift */; };
-		E09789CF102FC81A1CC267D1 /* RoovixApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1691572138041B9EF4C962C0 /* RoovixApp.swift */; };
-		E5126F15A9043E3B563F8065 /* OnlineModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3EF0458EF0045A1DCCB8319 /* OnlineModels.swift */; };
-		E603364D39ADF3F633661C81 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */; };
-		EB96BDB70C46589C7264FBB2 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67D39570304C68C5749454DD /* SoundEngine.swift */; };
-		F35CAACB356F594BF4DAE4C9 /* ModeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD640B7194A929E9C3C74AE1 /* ModeStyle.swift */; };
-		FF946962323C98DC2E189237 /* GameFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77CB4F561FAF6D2D7D53AD40 /* GameFlowUITests.swift */; };
+		0902A4FB64C25027CDC1036E /* HandGlyph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D0F5F96FACEE8034FBA10AE /* HandGlyph.swift */; };
+		0F0978EB4097BA4D8D569247 /* StoreShotsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9C7FDF3597C49573D724CC9 /* StoreShotsUITests.swift */; };
+		1637DF39F7D3C36B4B94397E /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFCE94895AC0C00E43F60307 /* DemoData.swift */; };
+		1692B54A451AD960FD514B4B /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545298903F87A0B6016B1D70 /* PlayView.swift */; };
+		18297D8080677E5BC45D881B /* HowToPlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F868559E39D9994B475D5F3D /* HowToPlayView.swift */; };
+		1F9EAB3AFA84E53AEA77D459 /* MatchSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18337E96292FFBD6C065048E /* MatchSetup.swift */; };
+		30C4435CE64ABC41B0B4CBEC /* OnlineLobbyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFAF54E0F081C663CDFABFA4 /* OnlineLobbyViewModel.swift */; };
+		3A04F8E76C46CA2FFA31F26C /* GameRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0A170748E50F49B43EF9F5B /* GameRulesTests.swift */; };
+		407A84180C9CABF7D7C8248D /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = BB1241643F7FAB6FB34AF9C2 /* FirebaseDatabase */; };
+		42C542013C2EF448B6DCD9B1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0A6CF2851D29335B783CC51 /* Assets.xcassets */; };
+		45538BB7CD6C1F5650C03382 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7070F3725C8AA386E7B9745C /* MainTabView.swift */; };
+		4C6E0645B9AF004DBB2C6B81 /* SetupSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99906BFB78F5C0D6702DDB47 /* SetupSheets.swift */; };
+		4DD9DAEB304C8DB3AC6D7450 /* MatchesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2104E38BB50BB9F6B0721601 /* MatchesViewModel.swift */; };
+		63C91D04C38A6ACA445E9038 /* LaunchOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50909CA04485349D2E8489C7 /* LaunchOptions.swift */; };
+		6B9A94DE2824991D62B4418A /* MatchesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79CCA2ACD2F8E2B4DA876B71 /* MatchesView.swift */; };
+		7348FEE305B56F6BB8613196 /* AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A079F349530E63606BC3C87 /* AvatarView.swift */; };
+		78779579CCE0098EBB82CBA8 /* PortalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A376BD590B015CF9D71CB667 /* PortalUITests.swift */; };
+		7DA58CB24D079C42D12A69F8 /* BallChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99C01099F8C2E347195EF931 /* BallChip.swift */; };
+		8616C34716AD624B2F6478E5 /* ResultOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6D63825F4B8F00BF792039 /* ResultOverlay.swift */; };
+		87B3C16B723887FB3D3AE063 /* ScorecardSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B69E9F522E6B284F0C0651 /* ScorecardSheet.swift */; };
+		90F88154A8944E018A89E42C /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD641F8BBBEA4E9A0BC0E14E /* AppState.swift */; };
+		913EBE0429E107D93046FAE3 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E104CFD0C33F0106CA133B /* FirebaseService.swift */; };
+		940AE92496D3DF38A4D2A469 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BEB1FD4C48D58F409E96D61 /* HomeViewModel.swift */; };
+		99623887003A0B61BDB6650B /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D18B6986E03CFC8AABA9AB1 /* ProfileView.swift */; };
+		9DDF7AB53AFBDF14BA65E33D /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA66A2A6CA7F99CF6C078389 /* MatchView.swift */; };
+		9FE745ADADCA16C807B15A09 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65D625E76E8A1C2E909FE15 /* SoundEngine.swift */; };
+		A0EFD4836046526E83EBEA86 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8501AD8FB159718C56D993F5 /* Theme.swift */; };
+		A194900DB525050E58978271 /* MatchRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C1C954C263282081FC980E /* MatchRow.swift */; };
+		A2764014103F8EB9685EA2D9 /* GameRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDA0D50384149CC23D79F58 /* GameRules.swift */; };
+		A309A2C8115ADF5A65FC367A /* OnlineModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7810F39540A69129CDCAA035 /* OnlineModels.swift */; };
+		A6C1F3FE0640178611C0F466 /* GameFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12B3880937F8792CB8ABEDA1 /* GameFlowUITests.swift */; };
+		A7EAFD0BCBDEC654253CE470 /* TossView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D058EF80C94A90D0305119A /* TossView.swift */; };
+		AA0CF3B07C92624F3684BAF5 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = 86DBD69BA07493D338A83A90 /* FirebaseRemoteConfig */; };
+		AFE65E54546F2E9E3EDB990E /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 4B8345F2A52E4ECCF9E0C419 /* FirebaseAuth */; };
+		B8D8AD1207B08F455AA1657B /* TacticalAI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82C4791FFA2A919A884526D2 /* TacticalAI.swift */; };
+		BD1A5BE722B71E95EA3B14AB /* MatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 337A7F2D58B8673741FE7D55 /* MatchViewModel.swift */; };
+		BEAECBFFA02DF3384338856F /* RoovixApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC4CFF1B89F18F010F269AB /* RoovixApp.swift */; };
+		BF70952B268ABA42EC757CA6 /* MatchmakingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B67049E0389BC5A20F9B4F53 /* MatchmakingService.swift */; };
+		C4322A9655B08BD1582961BD /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AEACEF274EA8B28ED1CD06F /* ProfileStore.swift */; };
+		CA3C7FEE433DD68614AB28CA /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65F5E280BF50442F6B5626E /* Haptics.swift */; };
+		CA3D34A62363D599186E5276 /* OnlineFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12C7AF9B891B154387EA5B2A /* OnlineFlowView.swift */; };
+		D57E39B8F54C3AF1C6E67D3F /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 928F5654B102606E5293E699 /* AppSettings.swift */; };
+		DBDC224556853AA6687A09C3 /* LiveServerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230899E521E47E14532DCDA5 /* LiveServerUITests.swift */; };
+		DC855F8333A2DA700FD47402 /* PortalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7558073548FADA2D58D74CA5 /* PortalViewModel.swift */; };
+		DFEBAE0C3FEE6FE43305D214 /* RemoteConfigService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CB751F88F855DF79661E14E /* RemoteConfigService.swift */; };
+		E282AAE77D24FD2D09D42D98 /* OnlineRoom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03AD064A110C3F223BC36D30 /* OnlineRoom.swift */; };
+		E73866749B6E99243010F64D /* Reaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CCC149B37B4CF30AF64F23C /* Reaction.swift */; };
+		E95DA052288EE86B9587728F /* Confetti.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D400B812BF35BD331D5D1B /* Confetti.swift */; };
+		EA2A17C68479D4F5543080AF /* PortalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9305FCA690910A871D177821 /* PortalView.swift */; };
+		F161BE2E524BB797D1D473E9 /* ModeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB69AE35264FBABCDCF39BB8 /* ModeStyle.swift */; };
+		F553CC8A0BF9C8443BC0A6CE /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99179FC32D17900B60B56A4 /* SplashView.swift */; };
+		F9350C5EE91EEA4A0A03C97D /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F15ACF90AA1E9F4F0A604C8 /* ProfileViewModel.swift */; };
+		F9EC2F9906F27A7670FEC1A2 /* OnlineFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 743664E58CC922B5B2E7C079 /* OnlineFlowUITests.swift */; };
+		FDC6EEF22EFEB45DFE0B9254 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E0EFB69826F6574B85A7C07 /* OnboardingView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		EF59F6F7BBB1059E9E70128A /* PBXContainerItemProxy */ = {
+		69E276631182D4A7DE47EFA1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = AA0167B172DEF7A17C1C0ADB /* Project object */;
+			containerPortal = 56EAC498C5F22DF2FA2ABC11 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 21A5518CEA9ED6450208A9E3;
+			remoteGlobalIDString = 7A22480CB8EE849F86D0ECC0;
 			remoteInfo = Roovix;
 		};
-		F2D3A4A589ECBF8F9C06EFEE /* PBXContainerItemProxy */ = {
+		E1BE68F28A0C4048BDFB2AC7 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = AA0167B172DEF7A17C1C0ADB /* Project object */;
+			containerPortal = 56EAC498C5F22DF2FA2ABC11 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 21A5518CEA9ED6450208A9E3;
+			remoteGlobalIDString = 7A22480CB8EE849F86D0ECC0;
 			remoteInfo = Roovix;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		03C36AD3A5ADF60FF7005F33 /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
-		045ECF2E314BE9EF6A10CEAE /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
-		08898CBA67DA86FED5C2AA22 /* OnlineRoom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineRoom.swift; sourceTree = "<group>"; };
-		09CB8505BC682631DC671552 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
-		0BF1033C7DF845A5BCBC2B1A /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
-		0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalUITests.swift; sourceTree = "<group>"; };
-		1088CAB0BEB3521CC93D8EE5 /* ScorecardSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScorecardSheet.swift; sourceTree = "<group>"; };
-		112FD327A5E973A80D47F932 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		1691572138041B9EF4C962C0 /* RoovixApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoovixApp.swift; sourceTree = "<group>"; };
-		17819461296A3EB0A8DE7310 /* GameRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRulesTests.swift; sourceTree = "<group>"; };
-		2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
-		23E64C07B1DEAD9723FC37BB /* MatchesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesView.swift; sourceTree = "<group>"; };
-		27B5FD4827BBD037501F89AD /* HowToPlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToPlayView.swift; sourceTree = "<group>"; };
-		2A6740D878FF9143E7A0713C /* HandGlyph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGlyph.swift; sourceTree = "<group>"; };
-		2DD727A45EF28A759EF5357F /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
-		3A05597821D9FA6D7BDB82A2 /* RoovixTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RoovixTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		3D86847592AB3F3BB05B39A2 /* OnlineFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFlowView.swift; sourceTree = "<group>"; };
-		428B1E486D515C6C1D59BD5D /* Roovix.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Roovix.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		459BD9CF5C86B40F56A64428 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultOverlay.swift; sourceTree = "<group>"; };
-		4B8711B016F8BB245BDE5BA5 /* TossView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TossView.swift; sourceTree = "<group>"; };
-		55AAEE22BE902A86DE90D680 /* MatchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchViewModel.swift; sourceTree = "<group>"; };
-		67D39570304C68C5749454DD /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
-		6F7A74172B229A1C31AF4AE7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		776CD82490510C432AF7671E /* PortalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalViewModel.swift; sourceTree = "<group>"; };
-		77CB4F561FAF6D2D7D53AD40 /* GameFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameFlowUITests.swift; sourceTree = "<group>"; };
-		7DD9F13520CFB300F33937C4 /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
-		7E9FE07056AE4602239EED34 /* RemoteConfigService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteConfigService.swift; sourceTree = "<group>"; };
-		85A5ABC6D87734549D07A809 /* Reaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reaction.swift; sourceTree = "<group>"; };
-		908BAD6279B612FF32E1EB3A /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
-		90A9A9076B82BF2BEC1C2AFB /* MatchSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchSetup.swift; sourceTree = "<group>"; };
-		9294E414A0EB79849DF0A5EC /* TacticalAI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TacticalAI.swift; sourceTree = "<group>"; };
-		93F23EC2CFDACE92FDB43C38 /* PortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalView.swift; sourceTree = "<group>"; };
-		95581CB27A30AACD22C79761 /* Confetti.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Confetti.swift; sourceTree = "<group>"; };
-		A0ABCD6E47126B6FD4048EA6 /* MatchmakingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchmakingService.swift; sourceTree = "<group>"; };
-		A35C52D3CB6655D6B9CD9600 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
-		A4B1E6B0F2177A17A49B7301 /* OnlineLobbyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineLobbyViewModel.swift; sourceTree = "<group>"; };
-		AD640B7194A929E9C3C74AE1 /* ModeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeStyle.swift; sourceTree = "<group>"; };
-		AE7726A727CDE6B492BA4312 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
-		AF9A007A128040B0906049B3 /* LiveServerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveServerUITests.swift; sourceTree = "<group>"; };
-		AFD84425E3E90AB0E6D73239 /* SetupSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupSheets.swift; sourceTree = "<group>"; };
-		B43E0DCF8BD2309C7F04A2C1 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
-		C69796A3C481CB3B0EC8DCE9 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarView.swift; sourceTree = "<group>"; };
-		CB285506260516623D8181DE /* OnlineFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFlowUITests.swift; sourceTree = "<group>"; };
-		D3EF0458EF0045A1DCCB8319 /* OnlineModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineModels.swift; sourceTree = "<group>"; };
-		D487A6EA8B7782BBF5166643 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
-		E2B7A3930E08F64DA43A3028 /* BallChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallChip.swift; sourceTree = "<group>"; };
-		E3B6DBFCBBE2B0B15ADEDACD /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		E43A6576575622D70F2EE296 /* MatchesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesViewModel.swift; sourceTree = "<group>"; };
-		F19C3047B869868A33686A81 /* RoovixUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RoovixUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		F7B85588A7D1FB27DB8B40EF /* GameRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRules.swift; sourceTree = "<group>"; };
-		F81860280D77632FC878A274 /* MatchRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRow.swift; sourceTree = "<group>"; };
-		F81D750D06DF50F3D9367E89 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		03AD064A110C3F223BC36D30 /* OnlineRoom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineRoom.swift; sourceTree = "<group>"; };
+		11B69E9F522E6B284F0C0651 /* ScorecardSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScorecardSheet.swift; sourceTree = "<group>"; };
+		12B3880937F8792CB8ABEDA1 /* GameFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameFlowUITests.swift; sourceTree = "<group>"; };
+		12C7AF9B891B154387EA5B2A /* OnlineFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFlowView.swift; sourceTree = "<group>"; };
+		18337E96292FFBD6C065048E /* MatchSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchSetup.swift; sourceTree = "<group>"; };
+		1D18B6986E03CFC8AABA9AB1 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		1F6D63825F4B8F00BF792039 /* ResultOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultOverlay.swift; sourceTree = "<group>"; };
+		2104E38BB50BB9F6B0721601 /* MatchesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesViewModel.swift; sourceTree = "<group>"; };
+		223FA37892FD0360A8A684AA /* RoovixUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RoovixUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		230899E521E47E14532DCDA5 /* LiveServerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveServerUITests.swift; sourceTree = "<group>"; };
+		2A079F349530E63606BC3C87 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarView.swift; sourceTree = "<group>"; };
+		2AEACEF274EA8B28ED1CD06F /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		337A7F2D58B8673741FE7D55 /* MatchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchViewModel.swift; sourceTree = "<group>"; };
+		50909CA04485349D2E8489C7 /* LaunchOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchOptions.swift; sourceTree = "<group>"; };
+		52C1C954C263282081FC980E /* MatchRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRow.swift; sourceTree = "<group>"; };
+		52D400B812BF35BD331D5D1B /* Confetti.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Confetti.swift; sourceTree = "<group>"; };
+		545298903F87A0B6016B1D70 /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
+		5D058EF80C94A90D0305119A /* TossView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TossView.swift; sourceTree = "<group>"; };
+		654436980567AF5B73A695E6 /* RoovixTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RoovixTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E0EFB69826F6574B85A7C07 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		6EDA0D50384149CC23D79F58 /* GameRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRules.swift; sourceTree = "<group>"; };
+		7070F3725C8AA386E7B9745C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		743664E58CC922B5B2E7C079 /* OnlineFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFlowUITests.swift; sourceTree = "<group>"; };
+		7558073548FADA2D58D74CA5 /* PortalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalViewModel.swift; sourceTree = "<group>"; };
+		7810F39540A69129CDCAA035 /* OnlineModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineModels.swift; sourceTree = "<group>"; };
+		79CCA2ACD2F8E2B4DA876B71 /* MatchesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesView.swift; sourceTree = "<group>"; };
+		7CCC149B37B4CF30AF64F23C /* Reaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reaction.swift; sourceTree = "<group>"; };
+		7D0F5F96FACEE8034FBA10AE /* HandGlyph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandGlyph.swift; sourceTree = "<group>"; };
+		82C4791FFA2A919A884526D2 /* TacticalAI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TacticalAI.swift; sourceTree = "<group>"; };
+		8501AD8FB159718C56D993F5 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		874EC3173A336BA893AC81FE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		928F5654B102606E5293E699 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		9305FCA690910A871D177821 /* PortalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalView.swift; sourceTree = "<group>"; };
+		99906BFB78F5C0D6702DDB47 /* SetupSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupSheets.swift; sourceTree = "<group>"; };
+		99C01099F8C2E347195EF931 /* BallChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BallChip.swift; sourceTree = "<group>"; };
+		9BEB1FD4C48D58F409E96D61 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		9CB751F88F855DF79661E14E /* RemoteConfigService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteConfigService.swift; sourceTree = "<group>"; };
+		9F15ACF90AA1E9F4F0A604C8 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		A0E104CFD0C33F0106CA133B /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		A376BD590B015CF9D71CB667 /* PortalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalUITests.swift; sourceTree = "<group>"; };
+		A65D625E76E8A1C2E909FE15 /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
+		A65F5E280BF50442F6B5626E /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		AB69AE35264FBABCDCF39BB8 /* ModeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeStyle.swift; sourceTree = "<group>"; };
+		B0A6CF2851D29335B783CC51 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B63E6CF87E0AF2AB981FE61D /* Roovix.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Roovix.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B67049E0389BC5A20F9B4F53 /* MatchmakingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchmakingService.swift; sourceTree = "<group>"; };
+		BA66A2A6CA7F99CF6C078389 /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
+		BD641F8BBBEA4E9A0BC0E14E /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		BDC4CFF1B89F18F010F269AB /* RoovixApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoovixApp.swift; sourceTree = "<group>"; };
+		C0A170748E50F49B43EF9F5B /* GameRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRulesTests.swift; sourceTree = "<group>"; };
+		DFAF54E0F081C663CDFABFA4 /* OnlineLobbyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineLobbyViewModel.swift; sourceTree = "<group>"; };
+		DFCE94895AC0C00E43F60307 /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		E9C7FDF3597C49573D724CC9 /* StoreShotsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreShotsUITests.swift; sourceTree = "<group>"; };
+		F868559E39D9994B475D5F3D /* HowToPlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToPlayView.swift; sourceTree = "<group>"; };
+		F99179FC32D17900B60B56A4 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		5DD15DC4B5637E53BA7E1CF5 /* Frameworks */ = {
+		04FDDBD3C628FD3FE4B29599 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				321167DAD0ACB9BCE62ECB24 /* FirebaseAuth in Frameworks */,
-				3DFD9A7346F03B6F89F4EEF8 /* FirebaseDatabase in Frameworks */,
-				315AA890D4058CC302891D90 /* FirebaseRemoteConfig in Frameworks */,
+				AFE65E54546F2E9E3EDB990E /* FirebaseAuth in Frameworks */,
+				407A84180C9CABF7D7C8248D /* FirebaseDatabase in Frameworks */,
+				AA0CF3B07C92624F3684BAF5 /* FirebaseRemoteConfig in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0DBBE3E396D6C06AFB0B5860 /* Components */ = {
+		10BBBD8CB8D5039FE358940E /* Roovix */ = {
 			isa = PBXGroup;
 			children = (
-				C69796A3C481CB3B0EC8DCE9 /* AvatarView.swift */,
-				E2B7A3930E08F64DA43A3028 /* BallChip.swift */,
-				95581CB27A30AACD22C79761 /* Confetti.swift */,
-				2A6740D878FF9143E7A0713C /* HandGlyph.swift */,
-				F81860280D77632FC878A274 /* MatchRow.swift */,
-				AD640B7194A929E9C3C74AE1 /* ModeStyle.swift */,
-			);
-			path = Components;
-			sourceTree = "<group>";
-		};
-		1366EFF953EA24FCC71A8AC5 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				428B1E486D515C6C1D59BD5D /* Roovix.app */,
-				3A05597821D9FA6D7BDB82A2 /* RoovixTests.xctest */,
-				F19C3047B869868A33686A81 /* RoovixUITests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		25128DE82F4B34DC0223E249 /* Game */ = {
-			isa = PBXGroup;
-			children = (
-				F7B85588A7D1FB27DB8B40EF /* GameRules.swift */,
-				90A9A9076B82BF2BEC1C2AFB /* MatchSetup.swift */,
-				85A5ABC6D87734549D07A809 /* Reaction.swift */,
-				9294E414A0EB79849DF0A5EC /* TacticalAI.swift */,
-			);
-			path = Game;
-			sourceTree = "<group>";
-		};
-		67321983D702FCD85CACBD78 /* Match */ = {
-			isa = PBXGroup;
-			children = (
-				2DD727A45EF28A759EF5357F /* MatchView.swift */,
-				489D2F0838A24ABA424FC9EA /* ResultOverlay.swift */,
-				4B8711B016F8BB245BDE5BA5 /* TossView.swift */,
-			);
-			path = Match;
-			sourceTree = "<group>";
-		};
-		693549E240421AACBA516E73 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				0DBBE3E396D6C06AFB0B5860 /* Components */,
-				67321983D702FCD85CACBD78 /* Match */,
-				DFC86730D916881F8752B506 /* Screens */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		76920B4C0B42CBE1CED0C38B /* Roovix */ = {
-			isa = PBXGroup;
-			children = (
-				459BD9CF5C86B40F56A64428 /* Info.plist */,
-				896186D80C3126671901EE2B /* App */,
-				D4D5C6B1F2CE6A5D8C968ED8 /* Core */,
-				25128DE82F4B34DC0223E249 /* Game */,
-				7ABAB8DE22EC25073FCBFEC9 /* Online */,
-				A8A5B6E93341BDFB09CBEA39 /* Resources */,
-				E6E99D9484275BC8E82140E5 /* ViewModels */,
-				693549E240421AACBA516E73 /* Views */,
+				874EC3173A336BA893AC81FE /* Info.plist */,
+				51F91A3ACC7B4DA355B1F5AC /* App */,
+				80A660B1706BB3324A5A699D /* Core */,
+				555037CDB330FB829C808305 /* Game */,
+				D6F956B6814716F677EEB6A0 /* Online */,
+				8AF152AF42098EC7A9315B98 /* Resources */,
+				9196E9DB4319955FDC49F07F /* ViewModels */,
+				7386A2B517C02C5207C56232 /* Views */,
 			);
 			path = Roovix;
 			sourceTree = "<group>";
 		};
-		7ABAB8DE22EC25073FCBFEC9 /* Online */ = {
+		1A8605331BF64A0FC644DB5B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				03C36AD3A5ADF60FF7005F33 /* FirebaseService.swift */,
-				A0ABCD6E47126B6FD4048EA6 /* MatchmakingService.swift */,
-				D3EF0458EF0045A1DCCB8319 /* OnlineModels.swift */,
-				08898CBA67DA86FED5C2AA22 /* OnlineRoom.swift */,
-				7E9FE07056AE4602239EED34 /* RemoteConfigService.swift */,
+				B63E6CF87E0AF2AB981FE61D /* Roovix.app */,
+				654436980567AF5B73A695E6 /* RoovixTests.xctest */,
+				223FA37892FD0360A8A684AA /* RoovixUITests.xctest */,
 			);
-			path = Online;
+			name = Products;
 			sourceTree = "<group>";
 		};
-		896186D80C3126671901EE2B /* App */ = {
+		2DFA631C103AF091828CF4EC /* RoovixTests */ = {
 			isa = PBXGroup;
 			children = (
-				112FD327A5E973A80D47F932 /* AppState.swift */,
-				1691572138041B9EF4C962C0 /* RoovixApp.swift */,
-			);
-			path = App;
-			sourceTree = "<group>";
-		};
-		A8A5B6E93341BDFB09CBEA39 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				6F7A74172B229A1C31AF4AE7 /* Assets.xcassets */,
-				E3B6DBFCBBE2B0B15ADEDACD /* GoogleService-Info.plist */,
-			);
-			path = Resources;
-			sourceTree = "<group>";
-		};
-		C72FCBAD6AC75D319E219F4E /* RoovixTests */ = {
-			isa = PBXGroup;
-			children = (
-				17819461296A3EB0A8DE7310 /* GameRulesTests.swift */,
+				C0A170748E50F49B43EF9F5B /* GameRulesTests.swift */,
 			);
 			path = RoovixTests;
 			sourceTree = "<group>";
 		};
-		C8A54586D416DDF0DBF26094 = {
+		36CAD336D2DDC8020D59DD6C /* RoovixUITests */ = {
 			isa = PBXGroup;
 			children = (
-				76920B4C0B42CBE1CED0C38B /* Roovix */,
-				C72FCBAD6AC75D319E219F4E /* RoovixTests */,
-				C8B9BE1DEA0A039760A1FDCB /* RoovixUITests */,
-				1366EFF953EA24FCC71A8AC5 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		C8B9BE1DEA0A039760A1FDCB /* RoovixUITests */ = {
-			isa = PBXGroup;
-			children = (
-				77CB4F561FAF6D2D7D53AD40 /* GameFlowUITests.swift */,
-				AF9A007A128040B0906049B3 /* LiveServerUITests.swift */,
-				CB285506260516623D8181DE /* OnlineFlowUITests.swift */,
-				0DD91D901B9C2DC8A883A342 /* PortalUITests.swift */,
+				12B3880937F8792CB8ABEDA1 /* GameFlowUITests.swift */,
+				230899E521E47E14532DCDA5 /* LiveServerUITests.swift */,
+				743664E58CC922B5B2E7C079 /* OnlineFlowUITests.swift */,
+				A376BD590B015CF9D71CB667 /* PortalUITests.swift */,
+				E9C7FDF3597C49573D724CC9 /* StoreShotsUITests.swift */,
 			);
 			path = RoovixUITests;
 			sourceTree = "<group>";
 		};
-		D4D5C6B1F2CE6A5D8C968ED8 /* Core */ = {
+		51F91A3ACC7B4DA355B1F5AC /* App */ = {
 			isa = PBXGroup;
 			children = (
-				0BF1033C7DF845A5BCBC2B1A /* AppSettings.swift */,
-				045ECF2E314BE9EF6A10CEAE /* Haptics.swift */,
-				908BAD6279B612FF32E1EB3A /* ProfileStore.swift */,
-				67D39570304C68C5749454DD /* SoundEngine.swift */,
-				09CB8505BC682631DC671552 /* Theme.swift */,
+				BD641F8BBBEA4E9A0BC0E14E /* AppState.swift */,
+				BDC4CFF1B89F18F010F269AB /* RoovixApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		555037CDB330FB829C808305 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				6EDA0D50384149CC23D79F58 /* GameRules.swift */,
+				18337E96292FFBD6C065048E /* MatchSetup.swift */,
+				7CCC149B37B4CF30AF64F23C /* Reaction.swift */,
+				82C4791FFA2A919A884526D2 /* TacticalAI.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		7386A2B517C02C5207C56232 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7795AFA3D00F9307793463C9 /* Components */,
+				8831F73696F7ECD2CE6456E4 /* Match */,
+				BF5B2D9BFCE5C3C64AB6CA7A /* Screens */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7795AFA3D00F9307793463C9 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2A079F349530E63606BC3C87 /* AvatarView.swift */,
+				99C01099F8C2E347195EF931 /* BallChip.swift */,
+				52D400B812BF35BD331D5D1B /* Confetti.swift */,
+				7D0F5F96FACEE8034FBA10AE /* HandGlyph.swift */,
+				52C1C954C263282081FC980E /* MatchRow.swift */,
+				AB69AE35264FBABCDCF39BB8 /* ModeStyle.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		80A660B1706BB3324A5A699D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				928F5654B102606E5293E699 /* AppSettings.swift */,
+				DFCE94895AC0C00E43F60307 /* DemoData.swift */,
+				A65F5E280BF50442F6B5626E /* Haptics.swift */,
+				50909CA04485349D2E8489C7 /* LaunchOptions.swift */,
+				2AEACEF274EA8B28ED1CD06F /* ProfileStore.swift */,
+				A65D625E76E8A1C2E909FE15 /* SoundEngine.swift */,
+				8501AD8FB159718C56D993F5 /* Theme.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
 		};
-		DFC86730D916881F8752B506 /* Screens */ = {
+		8831F73696F7ECD2CE6456E4 /* Match */ = {
 			isa = PBXGroup;
 			children = (
-				27B5FD4827BBD037501F89AD /* HowToPlayView.swift */,
-				2299BFD47C65DE4E0A7FB1CC /* MainTabView.swift */,
-				23E64C07B1DEAD9723FC37BB /* MatchesView.swift */,
-				F81D750D06DF50F3D9367E89 /* OnboardingView.swift */,
-				3D86847592AB3F3BB05B39A2 /* OnlineFlowView.swift */,
-				7DD9F13520CFB300F33937C4 /* PlayView.swift */,
-				93F23EC2CFDACE92FDB43C38 /* PortalView.swift */,
-				B43E0DCF8BD2309C7F04A2C1 /* ProfileView.swift */,
-				1088CAB0BEB3521CC93D8EE5 /* ScorecardSheet.swift */,
-				AFD84425E3E90AB0E6D73239 /* SetupSheets.swift */,
-				AE7726A727CDE6B492BA4312 /* SplashView.swift */,
+				BA66A2A6CA7F99CF6C078389 /* MatchView.swift */,
+				1F6D63825F4B8F00BF792039 /* ResultOverlay.swift */,
+				5D058EF80C94A90D0305119A /* TossView.swift */,
+			);
+			path = Match;
+			sourceTree = "<group>";
+		};
+		8AF152AF42098EC7A9315B98 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B0A6CF2851D29335B783CC51 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9196E9DB4319955FDC49F07F /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				9BEB1FD4C48D58F409E96D61 /* HomeViewModel.swift */,
+				2104E38BB50BB9F6B0721601 /* MatchesViewModel.swift */,
+				337A7F2D58B8673741FE7D55 /* MatchViewModel.swift */,
+				DFAF54E0F081C663CDFABFA4 /* OnlineLobbyViewModel.swift */,
+				7558073548FADA2D58D74CA5 /* PortalViewModel.swift */,
+				9F15ACF90AA1E9F4F0A604C8 /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		967B1F11DBD638F03ABF7923 = {
+			isa = PBXGroup;
+			children = (
+				10BBBD8CB8D5039FE358940E /* Roovix */,
+				2DFA631C103AF091828CF4EC /* RoovixTests */,
+				36CAD336D2DDC8020D59DD6C /* RoovixUITests */,
+				1A8605331BF64A0FC644DB5B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BF5B2D9BFCE5C3C64AB6CA7A /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				F868559E39D9994B475D5F3D /* HowToPlayView.swift */,
+				7070F3725C8AA386E7B9745C /* MainTabView.swift */,
+				79CCA2ACD2F8E2B4DA876B71 /* MatchesView.swift */,
+				6E0EFB69826F6574B85A7C07 /* OnboardingView.swift */,
+				12C7AF9B891B154387EA5B2A /* OnlineFlowView.swift */,
+				545298903F87A0B6016B1D70 /* PlayView.swift */,
+				9305FCA690910A871D177821 /* PortalView.swift */,
+				1D18B6986E03CFC8AABA9AB1 /* ProfileView.swift */,
+				11B69E9F522E6B284F0C0651 /* ScorecardSheet.swift */,
+				99906BFB78F5C0D6702DDB47 /* SetupSheets.swift */,
+				F99179FC32D17900B60B56A4 /* SplashView.swift */,
 			);
 			path = Screens;
 			sourceTree = "<group>";
 		};
-		E6E99D9484275BC8E82140E5 /* ViewModels */ = {
+		D6F956B6814716F677EEB6A0 /* Online */ = {
 			isa = PBXGroup;
 			children = (
-				A35C52D3CB6655D6B9CD9600 /* HomeViewModel.swift */,
-				E43A6576575622D70F2EE296 /* MatchesViewModel.swift */,
-				55AAEE22BE902A86DE90D680 /* MatchViewModel.swift */,
-				A4B1E6B0F2177A17A49B7301 /* OnlineLobbyViewModel.swift */,
-				776CD82490510C432AF7671E /* PortalViewModel.swift */,
-				D487A6EA8B7782BBF5166643 /* ProfileViewModel.swift */,
+				A0E104CFD0C33F0106CA133B /* FirebaseService.swift */,
+				B67049E0389BC5A20F9B4F53 /* MatchmakingService.swift */,
+				7810F39540A69129CDCAA035 /* OnlineModels.swift */,
+				03AD064A110C3F223BC36D30 /* OnlineRoom.swift */,
+				9CB751F88F855DF79661E14E /* RemoteConfigService.swift */,
 			);
-			path = ViewModels;
+			path = Online;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		025CE1E400EF2BE6CFBB147E /* RoovixTests */ = {
+		107FD50E3BA14E3D84131332 /* RoovixUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "RoovixTests" */;
+			buildConfigurationList = 6DBE55368D7701CB42818B99 /* Build configuration list for PBXNativeTarget "RoovixUITests" */;
 			buildPhases = (
-				80316C86BCB409A940A41F94 /* Sources */,
+				68980708FE9E13546121BE9D /* Sources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				52B4D5E1B6FE453C3C006419 /* PBXTargetDependency */,
+				57C0AD0A0B78367E89DF0C90 /* PBXTargetDependency */,
 			);
-			name = RoovixTests;
+			name = RoovixUITests;
 			packageProductDependencies = (
 			);
-			productName = RoovixTests;
-			productReference = 3A05597821D9FA6D7BDB82A2 /* RoovixTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
+			productName = RoovixUITests;
+			productReference = 223FA37892FD0360A8A684AA /* RoovixUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
-		21A5518CEA9ED6450208A9E3 /* Roovix */ = {
+		7A22480CB8EE849F86D0ECC0 /* Roovix */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "Roovix" */;
+			buildConfigurationList = 8F7817E58C403A30DB6C702B /* Build configuration list for PBXNativeTarget "Roovix" */;
 			buildPhases = (
-				596D44B51A57E2795B94451E /* Sources */,
-				C2090ECCDEF22735F3AA5972 /* Resources */,
-				5DD15DC4B5637E53BA7E1CF5 /* Frameworks */,
+				4BC4DB79B6D1CA0A34A7B330 /* Sources */,
+				10111C2ED2978C78C56A9589 /* Resources */,
+				04FDDBD3C628FD3FE4B29599 /* Frameworks */,
+				CB9FE04D79C8F3F3CB831B61 /* Copy Firebase config for this configuration */,
 			);
 			buildRules = (
 			);
@@ -354,215 +361,205 @@
 			);
 			name = Roovix;
 			packageProductDependencies = (
-				1365A9E472316A6B2D9E0426 /* FirebaseAuth */,
-				B3855C4C4419E73999D42521 /* FirebaseDatabase */,
-				15FDDEC407526E9B9476FB6F /* FirebaseRemoteConfig */,
+				4B8345F2A52E4ECCF9E0C419 /* FirebaseAuth */,
+				BB1241643F7FAB6FB34AF9C2 /* FirebaseDatabase */,
+				86DBD69BA07493D338A83A90 /* FirebaseRemoteConfig */,
 			);
 			productName = Roovix;
-			productReference = 428B1E486D515C6C1D59BD5D /* Roovix.app */;
+			productReference = B63E6CF87E0AF2AB981FE61D /* Roovix.app */;
 			productType = "com.apple.product-type.application";
 		};
-		337D005BD300A948AF54A0C7 /* RoovixUITests */ = {
+		BA5CDAD2A76176CCB8FD9F9D /* RoovixTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "RoovixUITests" */;
+			buildConfigurationList = D9BD303F10E39A6DF8A6E6EC /* Build configuration list for PBXNativeTarget "RoovixTests" */;
 			buildPhases = (
-				B06B0E3FF5B0E1318A7E7A5B /* Sources */,
+				A7770E38A59940B45B5E648B /* Sources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				A6A2D0CE6B2280C57CBC3F86 /* PBXTargetDependency */,
+				D0C70C8D591DCDC153F51DA4 /* PBXTargetDependency */,
 			);
-			name = RoovixUITests;
+			name = RoovixTests;
 			packageProductDependencies = (
 			);
-			productName = RoovixUITests;
-			productReference = F19C3047B869868A33686A81 /* RoovixUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
+			productName = RoovixTests;
+			productReference = 654436980567AF5B73A695E6 /* RoovixTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		AA0167B172DEF7A17C1C0ADB /* Project object */ = {
+		56EAC498C5F22DF2FA2ABC11 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					21A5518CEA9ED6450208A9E3 = {
-						ProvisioningStyle = Automatic;
+					107FD50E3BA14E3D84131332 = {
+						ProvisioningStyle = Manual;
+						TestTargetID = 7A22480CB8EE849F86D0ECC0;
 					};
-					337D005BD300A948AF54A0C7 = {
-						TestTargetID = 21A5518CEA9ED6450208A9E3;
+					7A22480CB8EE849F86D0ECC0 = {
+						ProvisioningStyle = Manual;
+					};
+					BA5CDAD2A76176CCB8FD9F9D = {
+						ProvisioningStyle = Manual;
 					};
 				};
 			};
-			buildConfigurationList = 203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "Roovix" */;
+			buildConfigurationList = 41BFA72EBB5983C30279A68F /* Build configuration list for PBXProject "Roovix" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
 				en,
 			);
-			mainGroup = C8A54586D416DDF0DBF26094;
+			mainGroup = 967B1F11DBD638F03ABF7923;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				031146CE137AF221DE679110 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 1366EFF953EA24FCC71A8AC5 /* Products */;
+			productRefGroup = 1A8605331BF64A0FC644DB5B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				21A5518CEA9ED6450208A9E3 /* Roovix */,
-				025CE1E400EF2BE6CFBB147E /* RoovixTests */,
-				337D005BD300A948AF54A0C7 /* RoovixUITests */,
+				7A22480CB8EE849F86D0ECC0 /* Roovix */,
+				BA5CDAD2A76176CCB8FD9F9D /* RoovixTests */,
+				107FD50E3BA14E3D84131332 /* RoovixUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		C2090ECCDEF22735F3AA5972 /* Resources */ = {
+		10111C2ED2978C78C56A9589 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2068CE0C821CFAA429111390 /* Assets.xcassets in Resources */,
-				86EC369CB18DEB7EDAE0584F /* GoogleService-Info.plist in Resources */,
+				42C542013C2EF448B6DCD9B1 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		CB9FE04D79C8F3F3CB831B61 /* Copy Firebase config for this configuration */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Config/$(CONFIGURATION)/GoogleService-Info.plist",
+			);
+			name = "Copy Firebase config for this configuration";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "src=\"$SRCROOT/Config/$CONFIGURATION/GoogleService-Info.plist\"\n[ -f \"$src\" ] || { echo \"error: $src is missing\"; exit 1; }\ncp \"$src\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/GoogleService-Info.plist\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
-		596D44B51A57E2795B94451E /* Sources */ = {
+		4BC4DB79B6D1CA0A34A7B330 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0D4CC095487E8130E5AFE835 /* AppSettings.swift in Sources */,
-				9A4091AEC4C82CABF91EB003 /* AppState.swift in Sources */,
-				3ABDD70C8CC86817C4BCB3EA /* AvatarView.swift in Sources */,
-				5DC87C846C6313634124D904 /* BallChip.swift in Sources */,
-				704BA5F8B3BBDA260D7AC4E6 /* Confetti.swift in Sources */,
-				BECD43C9D42454ABC969A8CC /* FirebaseService.swift in Sources */,
-				75939FB3D3FBC8B915BF9771 /* GameRules.swift in Sources */,
-				E09789CF102FC81A1CC267D1 /* RoovixApp.swift in Sources */,
-				D151BAE02B16CDCFD7FA9297 /* HandGlyph.swift in Sources */,
-				165A9F02283DB99B23902034 /* Haptics.swift in Sources */,
-				9EA5BDEBE985ED6D1514208B /* HomeViewModel.swift in Sources */,
-				A3F25BBC54FBB05D76165FBA /* HowToPlayView.swift in Sources */,
-				E603364D39ADF3F633661C81 /* MainTabView.swift in Sources */,
-				269383B0804EAEE5D6A6DCAD /* MatchRow.swift in Sources */,
-				0B5ACC9BD41C5F2730A3970C /* MatchSetup.swift in Sources */,
-				9E97102CF7075EF4CF505E9A /* MatchView.swift in Sources */,
-				1355737679B1957DDD6DE541 /* MatchViewModel.swift in Sources */,
-				ACFC0A2327B33672B6EAB63A /* MatchesView.swift in Sources */,
-				71401878E91104FFB0E35CAD /* MatchesViewModel.swift in Sources */,
-				5FF5A4AAC398346650044C47 /* MatchmakingService.swift in Sources */,
-				F35CAACB356F594BF4DAE4C9 /* ModeStyle.swift in Sources */,
-				DADE06E1248CE6E16E71EF4B /* OnboardingView.swift in Sources */,
-				02AB93F2F1F4AF5BB9A7E734 /* OnlineFlowView.swift in Sources */,
-				3430C71DF36E54BCF3FBD67E /* OnlineLobbyViewModel.swift in Sources */,
-				E5126F15A9043E3B563F8065 /* OnlineModels.swift in Sources */,
-				6EEA49F58AE1E692DAB5447A /* OnlineRoom.swift in Sources */,
-				0973C1791961CAD538AEDC14 /* PlayView.swift in Sources */,
-				8AC4C58051B492B52BACB78E /* PortalView.swift in Sources */,
-				2B737C8719D7F3DD070A4149 /* PortalViewModel.swift in Sources */,
-				26935552FF644A1CF7C40C3E /* ProfileStore.swift in Sources */,
-				32C058CA86F905F50CD54F8D /* ProfileView.swift in Sources */,
-				3582C3D6958222CEC3AFD877 /* ProfileViewModel.swift in Sources */,
-				CA48F19B070D26D2F52E58B5 /* Reaction.swift in Sources */,
-				3A34A8648416FE12C9452A24 /* RemoteConfigService.swift in Sources */,
-				D08887992CF7FED36E01D394 /* ResultOverlay.swift in Sources */,
-				7F42BFB35342D01EC5AC31D1 /* ScorecardSheet.swift in Sources */,
-				0911B089E2A1F7EEDE4BC7EE /* SetupSheets.swift in Sources */,
-				EB96BDB70C46589C7264FBB2 /* SoundEngine.swift in Sources */,
-				1105AB0B7D8F0444F3CCC14D /* SplashView.swift in Sources */,
-				8F5771CC94DD7418E0E469A4 /* TacticalAI.swift in Sources */,
-				508FEA09928AA491180B2102 /* Theme.swift in Sources */,
-				A2094970DF47E4F3158AD53A /* TossView.swift in Sources */,
+				D57E39B8F54C3AF1C6E67D3F /* AppSettings.swift in Sources */,
+				90F88154A8944E018A89E42C /* AppState.swift in Sources */,
+				7348FEE305B56F6BB8613196 /* AvatarView.swift in Sources */,
+				7DA58CB24D079C42D12A69F8 /* BallChip.swift in Sources */,
+				E95DA052288EE86B9587728F /* Confetti.swift in Sources */,
+				1637DF39F7D3C36B4B94397E /* DemoData.swift in Sources */,
+				913EBE0429E107D93046FAE3 /* FirebaseService.swift in Sources */,
+				A2764014103F8EB9685EA2D9 /* GameRules.swift in Sources */,
+				0902A4FB64C25027CDC1036E /* HandGlyph.swift in Sources */,
+				CA3C7FEE433DD68614AB28CA /* Haptics.swift in Sources */,
+				940AE92496D3DF38A4D2A469 /* HomeViewModel.swift in Sources */,
+				18297D8080677E5BC45D881B /* HowToPlayView.swift in Sources */,
+				63C91D04C38A6ACA445E9038 /* LaunchOptions.swift in Sources */,
+				45538BB7CD6C1F5650C03382 /* MainTabView.swift in Sources */,
+				A194900DB525050E58978271 /* MatchRow.swift in Sources */,
+				1F9EAB3AFA84E53AEA77D459 /* MatchSetup.swift in Sources */,
+				9DDF7AB53AFBDF14BA65E33D /* MatchView.swift in Sources */,
+				BD1A5BE722B71E95EA3B14AB /* MatchViewModel.swift in Sources */,
+				6B9A94DE2824991D62B4418A /* MatchesView.swift in Sources */,
+				4DD9DAEB304C8DB3AC6D7450 /* MatchesViewModel.swift in Sources */,
+				BF70952B268ABA42EC757CA6 /* MatchmakingService.swift in Sources */,
+				F161BE2E524BB797D1D473E9 /* ModeStyle.swift in Sources */,
+				FDC6EEF22EFEB45DFE0B9254 /* OnboardingView.swift in Sources */,
+				CA3D34A62363D599186E5276 /* OnlineFlowView.swift in Sources */,
+				30C4435CE64ABC41B0B4CBEC /* OnlineLobbyViewModel.swift in Sources */,
+				A309A2C8115ADF5A65FC367A /* OnlineModels.swift in Sources */,
+				E282AAE77D24FD2D09D42D98 /* OnlineRoom.swift in Sources */,
+				1692B54A451AD960FD514B4B /* PlayView.swift in Sources */,
+				EA2A17C68479D4F5543080AF /* PortalView.swift in Sources */,
+				DC855F8333A2DA700FD47402 /* PortalViewModel.swift in Sources */,
+				C4322A9655B08BD1582961BD /* ProfileStore.swift in Sources */,
+				99623887003A0B61BDB6650B /* ProfileView.swift in Sources */,
+				F9350C5EE91EEA4A0A03C97D /* ProfileViewModel.swift in Sources */,
+				E73866749B6E99243010F64D /* Reaction.swift in Sources */,
+				DFEBAE0C3FEE6FE43305D214 /* RemoteConfigService.swift in Sources */,
+				8616C34716AD624B2F6478E5 /* ResultOverlay.swift in Sources */,
+				BEAECBFFA02DF3384338856F /* RoovixApp.swift in Sources */,
+				87B3C16B723887FB3D3AE063 /* ScorecardSheet.swift in Sources */,
+				4C6E0645B9AF004DBB2C6B81 /* SetupSheets.swift in Sources */,
+				9FE745ADADCA16C807B15A09 /* SoundEngine.swift in Sources */,
+				F553CC8A0BF9C8443BC0A6CE /* SplashView.swift in Sources */,
+				B8D8AD1207B08F455AA1657B /* TacticalAI.swift in Sources */,
+				A0EFD4836046526E83EBEA86 /* Theme.swift in Sources */,
+				A7EAFD0BCBDEC654253CE470 /* TossView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		80316C86BCB409A940A41F94 /* Sources */ = {
+		68980708FE9E13546121BE9D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				83F0C27E1955948762F9C2DB /* GameRulesTests.swift in Sources */,
+				A6C1F3FE0640178611C0F466 /* GameFlowUITests.swift in Sources */,
+				DBDC224556853AA6687A09C3 /* LiveServerUITests.swift in Sources */,
+				F9EC2F9906F27A7670FEC1A2 /* OnlineFlowUITests.swift in Sources */,
+				78779579CCE0098EBB82CBA8 /* PortalUITests.swift in Sources */,
+				0F0978EB4097BA4D8D569247 /* StoreShotsUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B06B0E3FF5B0E1318A7E7A5B /* Sources */ = {
+		A7770E38A59940B45B5E648B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FF946962323C98DC2E189237 /* GameFlowUITests.swift in Sources */,
-				2C0B1E2F5BF9023BF4596EF6 /* LiveServerUITests.swift in Sources */,
-				B01940A37C6870F0F0FDEDEA /* OnlineFlowUITests.swift in Sources */,
-				4E0F2DFE8E4E82797D56871E /* PortalUITests.swift in Sources */,
+				3A04F8E76C46CA2FFA31F26C /* GameRulesTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		52B4D5E1B6FE453C3C006419 /* PBXTargetDependency */ = {
+		57C0AD0A0B78367E89DF0C90 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 21A5518CEA9ED6450208A9E3 /* Roovix */;
-			targetProxy = F2D3A4A589ECBF8F9C06EFEE /* PBXContainerItemProxy */;
+			target = 7A22480CB8EE849F86D0ECC0 /* Roovix */;
+			targetProxy = 69E276631182D4A7DE47EFA1 /* PBXContainerItemProxy */;
 		};
-		A6A2D0CE6B2280C57CBC3F86 /* PBXTargetDependency */ = {
+		D0C70C8D591DCDC153F51DA4 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 21A5518CEA9ED6450208A9E3 /* Roovix */;
-			targetProxy = EF59F6F7BBB1059E9E70128A /* PBXContainerItemProxy */;
+			target = 7A22480CB8EE849F86D0ECC0 /* Roovix */;
+			targetProxy = E1BE68F28A0C4048BDFB2AC7 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		196E9F920C9F95983EDEED71 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.tests;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Roovix.app/Roovix";
-			};
-			name = Release;
-		};
-		1A12A5111DB7F2A9264FD889 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = Roovix/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					"-ObjC",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild;
-				PRODUCT_NAME = Roovix;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		3796A625BF8B1C9F48D3D6EA /* Debug */ = {
+		2AB0868DF9DD71237EBB1340 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = com.zapp.testbuild;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -592,6 +589,8 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
@@ -625,7 +624,7 @@
 			};
 			name = Debug;
 		};
-		785260A97AEB1D225C4D2080 /* Debug */ = {
+		34DEFC949B56E059E930F5CA /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -635,17 +634,115 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Roovix.app/Roovix";
+			};
+			name = Release;
+		};
+		60AB8EA343B029E322323E5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Roovix.app/Roovix";
 			};
 			name = Debug;
 		};
-		AA44D68CD153ACFEF660E837 /* Release */ = {
+		6FAC7DBCB776ADD3ECD6EA78 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Roovix/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = Roovix;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		853370624AA90D79F9C02EB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).uitests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Roovix;
+			};
+			name = Release;
+		};
+		CC212AA3615EA5A6D7FCFEC8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).uitests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Roovix;
+			};
+			name = Debug;
+		};
+		D99DA1F518C8AB7D01DBD97A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Roovix/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = Roovix;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FCD292CD1F20BA75EEE62320 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = com.pending.roovix;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -675,6 +772,8 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
@@ -701,99 +800,41 @@
 			};
 			name = Release;
 		};
-		E51D65C0BCFC746A5449034A /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = Roovix/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					"-ObjC",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild;
-				PRODUCT_NAME = Roovix;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
-		F15DF65876CF5ED9680CDFC9 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.uitests;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Roovix;
-			};
-			name = Debug;
-		};
-		FA05EDDF6FC0FD07BA5D5E7B /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.zapp.testbuild.uitests;
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Roovix;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1A7CC6A7412EE5FF56E2F951 /* Build configuration list for PBXNativeTarget "RoovixTests" */ = {
+		41BFA72EBB5983C30279A68F /* Build configuration list for PBXProject "Roovix" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				785260A97AEB1D225C4D2080 /* Debug */,
-				196E9F920C9F95983EDEED71 /* Release */,
+				2AB0868DF9DD71237EBB1340 /* Debug */,
+				FCD292CD1F20BA75EEE62320 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		203C0DD399FF5B9704C6CCED /* Build configuration list for PBXProject "Roovix" */ = {
+		6DBE55368D7701CB42818B99 /* Build configuration list for PBXNativeTarget "RoovixUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				3796A625BF8B1C9F48D3D6EA /* Debug */,
-				AA44D68CD153ACFEF660E837 /* Release */,
+				CC212AA3615EA5A6D7FCFEC8 /* Debug */,
+				853370624AA90D79F9C02EB6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		C05468071F49071974D3FBEA /* Build configuration list for PBXNativeTarget "Roovix" */ = {
+		8F7817E58C403A30DB6C702B /* Build configuration list for PBXNativeTarget "Roovix" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1A12A5111DB7F2A9264FD889 /* Debug */,
-				E51D65C0BCFC746A5449034A /* Release */,
+				6FAC7DBCB776ADD3ECD6EA78 /* Debug */,
+				D99DA1F518C8AB7D01DBD97A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		E70636FA4DA3E1C56A2F5203 /* Build configuration list for PBXNativeTarget "RoovixUITests" */ = {
+		D9BD303F10E39A6DF8A6E6EC /* Build configuration list for PBXNativeTarget "RoovixTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F15DF65876CF5ED9680CDFC9 /* Debug */,
-				FA05EDDF6FC0FD07BA5D5E7B /* Release */,
+				60AB8EA343B029E322323E5D /* Debug */,
+				34DEFC949B56E059E930F5CA /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
@@ -801,7 +842,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+		031146CE137AF221DE679110 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
 			requirement = {
@@ -812,22 +853,22 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		1365A9E472316A6B2D9E0426 /* FirebaseAuth */ = {
+		4B8345F2A52E4ECCF9E0C419 /* FirebaseAuth */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 031146CE137AF221DE679110 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAuth;
 		};
-		15FDDEC407526E9B9476FB6F /* FirebaseRemoteConfig */ = {
+		86DBD69BA07493D338A83A90 /* FirebaseRemoteConfig */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 031146CE137AF221DE679110 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseRemoteConfig;
 		};
-		B3855C4C4419E73999D42521 /* FirebaseDatabase */ = {
+		BB1241643F7FAB6FB34AF9C2 /* FirebaseDatabase */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E53FBCA7891F816DD859AAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 031146CE137AF221DE679110 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseDatabase;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = AA0167B172DEF7A17C1C0ADB /* Project object */;
+	rootObject = 56EAC498C5F22DF2FA2ABC11 /* Project object */;
 }
