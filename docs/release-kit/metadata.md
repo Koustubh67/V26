@@ -1,6 +1,6 @@
 # Roovix: App Store metadata
 
-Paste into App Store Connect → App Information and version 1.0, or push it with the asc tool from `asc/`. The character count is in brackets.
+Paste into App Store Connect → App Information and version 2.0, or push it with the asc tool from `asc/`. The character count is in brackets.
 
 | Field | Value |
 |---|---|
@@ -57,15 +57,19 @@ MORE
 No sign-up: you play as a guest from the first launch. Delete my data removes your profile, stats and match history from the phone and from our servers. No ads and no in-app purchases.
 ```
 
-**What's New** [280] (`asc/release_notes.json`, en-US; other locales fall back to it. App Store Connect doesn't take What's New on a first release, so it shows from the next update.)
+**What's New** [342] (`asc/release_notes.json`, en-US; other locales fall back to it. Version 2.0 update.)
 
 ```
-Welcome to Roovix, hand cricket on your iPhone.
+Version 2.0
 
-• Quick Match: a fast one-over Super Over, online.
-• Friends: open a private room and share the 6-digit code or invite link.
-• Solo: take on Rookie, Pro or Legend, who learns your patterns.
-• Pass & Play: two players on one iPhone.
+New
+• Share your scorecard: open any match in the Matches tab and tap the share button to send the result and ball-by-ball overs to friends.
+
+Fixed
+• Crowd sound no longer keeps playing after a match ends.
+• Performance and stability improvements.
+
+Roovix: hand cricket on your iPhone. Quick Match, Friends, Solo and Pass & Play.
 ```
 
 ## Screenshots

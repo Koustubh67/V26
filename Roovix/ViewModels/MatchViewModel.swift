@@ -598,6 +598,9 @@ final class MatchViewModel: ObservableObject {
         stopWaiting()
         phase = .finished
 
+        // Silence the ambient crowd first; the win roar below then settles back to silence
+        // instead of leaving a murmur running on the result screen.
+        SoundEngine.shared.setCrowd(0)
         if isPassAndPlay || result.winner == localSide {
             SoundEngine.shared.play(.win)
             SoundEngine.shared.crowdBurst(0.9, duration: 2.2)
@@ -606,7 +609,6 @@ final class MatchViewModel: ObservableObject {
             SoundEngine.shared.play(.lose)
             Haptics.shared.lose()
         }
-        SoundEngine.shared.setCrowd(0.08)
 
         ProfileStore.shared.record(
             state: state,

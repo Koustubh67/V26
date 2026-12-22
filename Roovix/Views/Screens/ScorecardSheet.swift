@@ -15,6 +15,16 @@ struct ScorecardSheet: View {
                     .font(.display(28, .black))
                     .foregroundColor(Theme.textPrimary)
                 Spacer()
+                ShareLink(item: shareText) {
+                    Image(systemName: "square.and.arrow.up")
+                        .font(.system(size: 38 * 0.38, weight: .bold))
+                        .foregroundColor(Theme.textPrimary)
+                        .frame(width: 38, height: 38)
+                        .background(Circle().fill(Theme.surfaceRaised.opacity(0.85)))
+                        .overlay(Circle().stroke(Theme.strokeStrong, lineWidth: 1))
+                }
+                .buttonStyle(PressableStyle(scale: 0.9))
+                .accessibilityLabel("Share scorecard")
                 CircleIconButton(icon: "xmark", accessibility: "Close", size: 38) { dismiss() }
             }
             .padding(.horizontal, 20)
@@ -46,6 +56,20 @@ struct ScorecardSheet: View {
             }
         }
         .background(AppBackground(glow: tint))
+    }
+
+    // MARK: Sharing
+
+    /// Plain-text scorecard for the share sheet (Messages, WhatsApp, Notes…).
+    private var shareText: String {
+        var lines = ["Roovix · \(formatLine)", "vs \(match.opponent)", match.detail, ""]
+        for (index, digest) in (match.innings ?? []).enumerated() {
+            lines.append("\(index == 0 ? "1st" : "2nd") innings · \(digest.batter): \(digest.score)")
+            if !digest.balls.isEmpty { lines.append(digest.balls.joined(separator: " · ")) }
+            lines.append("")
+        }
+        lines.append("Played on Roovix, hand cricket on iPhone.")
+        return lines.joined(separator: "\n")
     }
 
     // MARK: Header
